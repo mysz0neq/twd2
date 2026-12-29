@@ -1,0 +1,1464 @@
+﻿osoba,szerokosc_px,wysokosc_px,orientacja,lat,lon,typ_aparatu,iso,jasnosc_sceny,lampa_blyskowa,urzadzenie,data_czas,data,miesiac,godzina,dzien_tygodnia
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1600.0,,0,Samsung Galaxy A26 5G,2026-01-01 00:45:15,2026-01-01,2026-01,0,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,0.0,0,Samsung Galaxy A26 5G,2026-01-01 00:45:24,2026-01-01,2026-01,0,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,0.0,0,Samsung Galaxy A26 5G,2026-01-01 00:45:29,2026-01-01,2026-01,0,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,0.0,0,Samsung Galaxy A26 5G,2026-01-01 00:45:37,2026-01-01,2026-01,0,Thursday
+Kalina,2448,3264,Pionowe,,,Tylny,1000.0,,0,Samsung Galaxy A26 5G,2026-01-01 00:45:46,2026-01-01,2026-01,0,Thursday
+Kalina,2448,3264,Pionowe,,,Tylny,1000.0,,0,Samsung Galaxy A26 5G,2026-01-01 00:45:53,2026-01-01,2026-01,0,Thursday
+Kalina,2448,3264,Pionowe,,,Tylny,640.0,,0,Samsung Galaxy A26 5G,2026-01-01 00:46:01,2026-01-01,2026-01,0,Thursday
+Kalina,2448,3264,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-01-01 00:46:31,2026-01-01,2026-01,0,Thursday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),3200.0,,0,Samsung Galaxy A26 5G,2026-01-01 00:47:02,2026-01-01,2026-01,0,Thursday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),1250.0,,0,Samsung Galaxy A26 5G,2026-01-01 00:47:10,2026-01-01,2026-01,0,Thursday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),1000.0,,0,Samsung Galaxy A26 5G,2026-01-01 00:47:22,2026-01-01,2026-01,0,Thursday
+Kalina,3096,4128,Pionowe,,,Przedni (Selfie),3200.0,,0,Samsung Galaxy A26 5G,2026-01-01 00:47:46,2026-01-01,2026-01,0,Thursday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),640.0,0.33,0,Samsung Galaxy A26 5G,2026-01-01 12:06:10,2026-01-01,2026-01,12,Thursday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),640.0,,0,Samsung Galaxy A26 5G,2026-01-01 12:06:46,2026-01-01,2026-01,12,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-01-01 15:12:10,2026-01-01,2026-01,15,Thursday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),640.0,,0,Samsung Galaxy A26 5G,2026-01-02 12:41:38,2026-01-02,2026-01,12,Friday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),640.0,,0,Samsung Galaxy A26 5G,2026-01-02 12:41:50,2026-01-02,2026-01,12,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,800.0,,0,Samsung Galaxy A26 5G,2026-01-04 22:43:34,2026-01-04,2026-01,22,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-01-05 17:35:48,2026-01-05,2026-01,17,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.47,0,Samsung Galaxy A26 5G,2026-01-10 14:05:36,2026-01-10,2026-01,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.5,0,Samsung Galaxy A26 5G,2026-01-10 14:05:45,2026-01-10,2026-01,14,Saturday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),500.0,0.46,0,Samsung Galaxy A26 5G,2026-01-15 22:53:24,2026-01-15,2026-01,22,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-01-16 20:00:41,2026-01-16,2026-01,20,Friday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),1250.0,,0,Samsung Galaxy A26 5G,2026-01-16 22:23:40,2026-01-16,2026-01,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-01-17 01:40:00,2026-01-17,2026-01,1,Saturday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),500.0,0.53,0,Samsung Galaxy A26 5G,2026-01-20 16:23:47,2026-01-20,2026-01,16,Tuesday
+Kalina,803,783,Poziome,,,Nieznany / Inny,160.0,2.96,0,Samsung Galaxy A26 5G,2026-01-28 13:43:53,2026-01-28,2026-01,13,Wednesday
+Kalina,1094,1023,Poziome,,,Nieznany / Inny,160.0,3.0,0,Samsung Galaxy A26 5G,2026-01-28 13:44:37,2026-01-28,2026-01,13,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,2.04,0,Samsung Galaxy A26 5G,2026-02-05 16:15:20,2026-02-05,2026-02,16,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,2.22,0,Samsung Galaxy A26 5G,2026-02-06 12:29:55,2026-02-06,2026-02,12,Friday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),500.0,0.29,0,Samsung Galaxy A26 5G,2026-02-06 15:33:11,2026-02-06,2026-02,15,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-02-06 16:20:16,2026-02-06,2026-02,16,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-02-06 18:13:08,2026-02-06,2026-02,18,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-02-06 19:22:16,2026-02-06,2026-02,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-02-06 19:23:05,2026-02-06,2026-02,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-02-06 19:23:07,2026-02-06,2026-02,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-02-06 19:23:31,2026-02-06,2026-02,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.86,0,Samsung Galaxy A26 5G,2026-02-13 13:57:54,2026-02-13,2026-02,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.68,0,Samsung Galaxy A26 5G,2026-02-13 13:57:58,2026-02-13,2026-02,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.52,0,Samsung Galaxy A26 5G,2026-02-13 13:57:59,2026-02-13,2026-02,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.58,0,Samsung Galaxy A26 5G,2026-02-13 13:58:01,2026-02-13,2026-02,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-02-13 19:22:06,2026-02-13,2026-02,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-02-13 19:22:38,2026-02-13,2026-02,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1600.0,,0,Samsung Galaxy A26 5G,2026-02-13 19:44:15,2026-02-13,2026-02,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1600.0,,0,Samsung Galaxy A26 5G,2026-02-13 19:44:18,2026-02-13,2026-02,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1600.0,,0,Samsung Galaxy A26 5G,2026-02-13 19:44:22,2026-02-13,2026-02,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1600.0,,0,Samsung Galaxy A26 5G,2026-02-13 19:44:25,2026-02-13,2026-02,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,0.26,0,Samsung Galaxy A26 5G,2026-02-13 19:56:14,2026-02-13,2026-02,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,0.26,0,Samsung Galaxy A26 5G,2026-02-13 19:56:17,2026-02-13,2026-02,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-02-13 20:21:49,2026-02-13,2026-02,20,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-02-13 20:41:56,2026-02-13,2026-02,20,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-02-13 20:42:10,2026-02-13,2026-02,20,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-02-13 22:13:19,2026-02-13,2026-02,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1600.0,,0,Samsung Galaxy A26 5G,2026-02-13 22:13:23,2026-02-13,2026-02,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1600.0,,0,Samsung Galaxy A26 5G,2026-02-13 22:13:26,2026-02-13,2026-02,22,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-02-13 23:30:33,2026-02-13,2026-02,23,Friday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),640.0,,0,Samsung Galaxy A26 5G,2026-02-13 23:30:52,2026-02-13,2026-02,23,Friday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),640.0,,0,Samsung Galaxy A26 5G,2026-02-13 23:30:54,2026-02-13,2026-02,23,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.11,0,Samsung Galaxy A26 5G,2026-02-26 12:36:06,2026-02-26,2026-02,12,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.11,0,Samsung Galaxy A26 5G,2026-02-26 12:36:09,2026-02-26,2026-02,12,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.13,0,Samsung Galaxy A26 5G,2026-03-05 00:48:59,2026-03-05,2026-03,0,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.09,0,Samsung Galaxy A26 5G,2026-03-05 00:49:24,2026-03-05,2026-03,0,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,0.53,0,Samsung Galaxy A26 5G,2026-03-09 15:06:35,2026-03-09,2026-03,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-03-14 00:11:35,2026-03-14,2026-03,0,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,160.0,2.4,0,Samsung Galaxy A26 5G,2026-03-17 01:10:13,2026-03-17,2026-03,1,Tuesday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),64.0,5.57,0,Samsung Galaxy A26 5G,2026-03-22 11:23:09,2026-03-22,2026-03,11,Sunday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),64.0,6.92,0,Samsung Galaxy A26 5G,2026-03-22 12:06:29,2026-03-22,2026-03,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-03-23 15:27:18,2026-03-23,2026-03,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-03-24 13:32:50,2026-03-24,2026-03,13,Tuesday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),640.0,,0,Samsung Galaxy A26 5G,2026-03-24 17:08:11,2026-03-24,2026-03,17,Tuesday
+Kalina,6120,8160,Pionowe,,,Nieznany / Inny,160.0,3.05,0,Samsung Galaxy A26 5G,2026-03-29 21:34:25,2026-03-29,2026-03,21,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.59,1,Samsung Galaxy A26 5G,2026-04-05 11:16:57,2026-04-05,2026-04,11,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.5,1,Samsung Galaxy A26 5G,2026-04-05 16:13:48,2026-04-05,2026-04,16,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.79,1,Samsung Galaxy A26 5G,2026-04-05 16:13:56,2026-04-05,2026-04,16,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.57,0,Samsung Galaxy A26 5G,2026-04-10 12:41:29,2026-04-10,2026-04,12,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,25.0,5.51,0,Samsung Galaxy A26 5G,2026-04-11 12:06:07,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,25.0,5.53,0,Samsung Galaxy A26 5G,2026-04-11 12:06:08,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,25.0,5.57,0,Samsung Galaxy A26 5G,2026-04-11 12:06:12,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.03,0,Samsung Galaxy A26 5G,2026-04-11 12:07:36,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,25.0,5.6,0,Samsung Galaxy A26 5G,2026-04-11 12:07:40,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,5.71,0,Samsung Galaxy A26 5G,2026-04-11 12:12:08,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.14,0,Samsung Galaxy A26 5G,2026-04-11 12:12:21,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.41,0,Samsung Galaxy A26 5G,2026-04-11 12:12:38,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,25.0,5.54,0,Samsung Galaxy A26 5G,2026-04-11 12:12:46,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,5.42,0,Samsung Galaxy A26 5G,2026-04-11 12:12:51,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,5.69,0,Samsung Galaxy A26 5G,2026-04-11 12:13:00,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,5.86,0,Samsung Galaxy A26 5G,2026-04-11 12:13:03,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.35,0,Samsung Galaxy A26 5G,2026-04-11 12:18:06,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.87,0,Samsung Galaxy A26 5G,2026-04-11 12:22:40,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.85,0,Samsung Galaxy A26 5G,2026-04-11 12:22:41,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.02,0,Samsung Galaxy A26 5G,2026-04-11 12:42:48,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.59,0,Samsung Galaxy A26 5G,2026-04-11 12:42:59,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.52,0,Samsung Galaxy A26 5G,2026-04-11 12:43:01,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.18,0,Samsung Galaxy A26 5G,2026-04-11 12:43:15,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.21,0,Samsung Galaxy A26 5G,2026-04-11 12:43:16,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.34,0,Samsung Galaxy A26 5G,2026-04-11 12:43:18,2026-04-11,2026-04,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-04-11 20:06:34,2026-04-11,2026-04,20,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,4000.0,,0,Samsung Galaxy A26 5G,2026-04-11 20:06:37,2026-04-11,2026-04,20,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,,0,Samsung Galaxy A26 5G,2026-04-11 20:06:40,2026-04-11,2026-04,20,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,3200.0,,0,Samsung Galaxy A26 5G,2026-04-11 20:06:43,2026-04-11,2026-04,20,Saturday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),3200.0,,1,Samsung Galaxy A26 5G,2026-04-11 20:06:50,2026-04-11,2026-04,20,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,,0,Samsung Galaxy A26 5G,2026-04-11 20:07:29,2026-04-11,2026-04,20,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,4000.0,,0,Samsung Galaxy A26 5G,2026-04-11 20:07:32,2026-04-11,2026-04,20,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-04-11 20:09:31,2026-04-11,2026-04,20,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,400.0,,0,Samsung Galaxy A26 5G,2026-04-11 20:09:36,2026-04-11,2026-04,20,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,6.72,0,Samsung Galaxy A26 5G,2026-04-12 11:59:19,2026-04-12,2026-04,11,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:03:41,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:03:54,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:03:56,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:04:04,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:04:06,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.19,0,Samsung Galaxy A26 5G,2026-04-12 12:09:43,2026-04-12,2026-04,12,Sunday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,7.87,0,Samsung Galaxy A26 5G,2026-04-12 12:09:46,2026-04-12,2026-04,12,Sunday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,8.09,0,Samsung Galaxy A26 5G,2026-04-12 12:09:47,2026-04-12,2026-04,12,Sunday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,6.75,0,Samsung Galaxy A26 5G,2026-04-12 12:09:49,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.17,0,Samsung Galaxy A26 5G,2026-04-12 12:10:42,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.18,0,Samsung Galaxy A26 5G,2026-04-12 12:10:43,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.1,0,Samsung Galaxy A26 5G,2026-04-12 12:10:45,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.1,0,Samsung Galaxy A26 5G,2026-04-12 12:10:46,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.56,0,Samsung Galaxy A26 5G,2026-04-12 12:11:00,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.11,0,Samsung Galaxy A26 5G,2026-04-12 12:11:28,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.14,0,Samsung Galaxy A26 5G,2026-04-12 12:11:29,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.83,0,Samsung Galaxy A26 5G,2026-04-12 12:13:39,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.02,0,Samsung Galaxy A26 5G,2026-04-12 12:13:53,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.09,0,Samsung Galaxy A26 5G,2026-04-12 12:15:46,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,250.0,0.71,0,Samsung Galaxy A26 5G,2026-04-12 12:19:25,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,250.0,0.7,0,Samsung Galaxy A26 5G,2026-04-12 12:19:26,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,250.0,0.69,0,Samsung Galaxy A26 5G,2026-04-12 12:19:27,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,200.0,1.8,0,Samsung Galaxy A26 5G,2026-04-12 12:23:13,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,200.0,1.83,0,Samsung Galaxy A26 5G,2026-04-12 12:23:15,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,160.0,1.9,0,Samsung Galaxy A26 5G,2026-04-12 12:23:21,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,160.0,2.02,0,Samsung Galaxy A26 5G,2026-04-12 12:23:25,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,160.0,2.0,0,Samsung Galaxy A26 5G,2026-04-12 12:23:27,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,125.0,2.04,0,Samsung Galaxy A26 5G,2026-04-12 12:23:29,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.25,0,Samsung Galaxy A26 5G,2026-04-12 12:25:03,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.61,0,Samsung Galaxy A26 5G,2026-04-12 12:25:10,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.54,0,Samsung Galaxy A26 5G,2026-04-12 12:25:11,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.25,0,Samsung Galaxy A26 5G,2026-04-12 12:25:16,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.9,0,Samsung Galaxy A26 5G,2026-04-12 12:25:28,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.33,0,Samsung Galaxy A26 5G,2026-04-12 12:26:10,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.34,0,Samsung Galaxy A26 5G,2026-04-12 12:26:12,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.34,0,Samsung Galaxy A26 5G,2026-04-12 12:26:13,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.23,0,Samsung Galaxy A26 5G,2026-04-12 12:26:15,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.1,0,Samsung Galaxy A26 5G,2026-04-12 12:28:12,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.08,0,Samsung Galaxy A26 5G,2026-04-12 12:28:33,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.27,0,Samsung Galaxy A26 5G,2026-04-12 12:32:37,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.21,0,Samsung Galaxy A26 5G,2026-04-12 12:38:55,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.23,0,Samsung Galaxy A26 5G,2026-04-12 12:38:56,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.29,0,Samsung Galaxy A26 5G,2026-04-12 12:38:58,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.24,0,Samsung Galaxy A26 5G,2026-04-12 12:38:59,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.24,0,Samsung Galaxy A26 5G,2026-04-12 12:39:02,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.28,0,Samsung Galaxy A26 5G,2026-04-12 12:39:02,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.28,0,Samsung Galaxy A26 5G,2026-04-12 12:39:03,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.29,0,Samsung Galaxy A26 5G,2026-04-12 12:39:04,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.31,0,Samsung Galaxy A26 5G,2026-04-12 12:39:04,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.0,0,Samsung Galaxy A26 5G,2026-04-12 12:39:28,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.74,0,Samsung Galaxy A26 5G,2026-04-12 12:39:29,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.84,0,Samsung Galaxy A26 5G,2026-04-12 12:39:30,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.04,0,Samsung Galaxy A26 5G,2026-04-12 12:39:31,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.34,0,Samsung Galaxy A26 5G,2026-04-12 12:41:08,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.43,0,Samsung Galaxy A26 5G,2026-04-12 12:41:30,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,4.73,0,Samsung Galaxy A26 5G,2026-04-12 12:41:54,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,4.69,0,Samsung Galaxy A26 5G,2026-04-12 12:42:03,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,4.44,0,Samsung Galaxy A26 5G,2026-04-12 12:42:04,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,5.06,0,Samsung Galaxy A26 5G,2026-04-12 12:42:38,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:47:59,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:48:03,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:50:11,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:51:14,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:51:20,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:51:21,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:52:07,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,2.29,0,Samsung Galaxy A26 5G,2026-04-12 12:52:20,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,100.0,2.3,0,Samsung Galaxy A26 5G,2026-04-12 12:52:21,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,50.0,3.37,0,Samsung Galaxy A26 5G,2026-04-12 12:54:24,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:54:30,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-04-12 12:54:33,2026-04-12,2026-04,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,1.8,0,Samsung Galaxy A26 5G,2026-04-12 13:00:35,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,1.97,0,Samsung Galaxy A26 5G,2026-04-12 13:00:36,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.48,0,Samsung Galaxy A26 5G,2026-04-12 13:05:54,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.76,0,Samsung Galaxy A26 5G,2026-04-12 13:06:05,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.36,0,Samsung Galaxy A26 5G,2026-04-12 13:06:07,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.95,0,Samsung Galaxy A26 5G,2026-04-12 13:07:35,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,25.0,8.57,0,Samsung Galaxy A26 5G,2026-04-12 13:12:32,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.59,0,Samsung Galaxy A26 5G,2026-04-12 13:12:33,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.59,0,Samsung Galaxy A26 5G,2026-04-12 13:12:35,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.59,0,Samsung Galaxy A26 5G,2026-04-12 13:12:36,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.89,0,Samsung Galaxy A26 5G,2026-04-12 13:16:45,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.16,0,Samsung Galaxy A26 5G,2026-04-12 13:17:14,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.08,0,Samsung Galaxy A26 5G,2026-04-12 13:17:15,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.05,0,Samsung Galaxy A26 5G,2026-04-12 13:45:46,2026-04-12,2026-04,13,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.15,0,Samsung Galaxy A26 5G,2026-04-13 13:05:10,2026-04-13,2026-04,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-04-14 20:36:53,2026-04-14,2026-04,20,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-04-14 20:36:55,2026-04-14,2026-04,20,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-04-14 20:37:02,2026-04-14,2026-04,20,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-04-14 20:37:03,2026-04-14,2026-04,20,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-04-14 20:37:05,2026-04-14,2026-04,20,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-04-14 20:37:06,2026-04-14,2026-04,20,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:33,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:35,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:35,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:36,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:37,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:38,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:39,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:40,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:40,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:41,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:42,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:43,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:44,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:45,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:46,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:47,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:48,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:48,2026-04-14,2026-04,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-04-14 22:16:49,2026-04-14,2026-04,22,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,80.0,3.29,0,Samsung Galaxy A26 5G,2026-04-15 13:08:55,2026-04-15,2026-04,13,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.91,0,Samsung Galaxy A26 5G,2026-04-19 11:41:45,2026-04-19,2026-04,11,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.35,0,Samsung Galaxy A26 5G,2026-04-21 13:21:27,2026-04-21,2026-04,13,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,250.0,2.33,0,Samsung Galaxy A26 5G,2026-04-22 19:54:43,2026-04-22,2026-04,19,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1600.0,,0,Samsung Galaxy A26 5G,2026-04-26 22:51:36,2026-04-26,2026-04,22,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.29,0,Samsung Galaxy A26 5G,2026-04-27 16:07:08,2026-04-27,2026-04,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-04-29 23:59:25,2026-04-29,2026-04,23,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.3,0,Samsung Galaxy A26 5G,2026-04-30 17:17:24,2026-04-30,2026-04,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.2,0,Samsung Galaxy A26 5G,2026-04-30 17:17:25,2026-04-30,2026-04,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.1,0,Samsung Galaxy A26 5G,2026-04-30 17:17:26,2026-04-30,2026-04,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.1,0,Samsung Galaxy A26 5G,2026-04-30 17:17:27,2026-04-30,2026-04,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.27,0,Samsung Galaxy A26 5G,2026-04-30 17:17:34,2026-04-30,2026-04,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.16,0,Samsung Galaxy A26 5G,2026-04-30 17:17:35,2026-04-30,2026-04,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.13,0,Samsung Galaxy A26 5G,2026-04-30 17:17:36,2026-04-30,2026-04,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.59,0,Samsung Galaxy A26 5G,2026-04-30 19:57:44,2026-04-30,2026-04,19,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.58,0,Samsung Galaxy A26 5G,2026-04-30 19:57:45,2026-04-30,2026-04,19,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,3.05,0,Samsung Galaxy A26 5G,2026-04-30 19:59:05,2026-04-30,2026-04,19,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,3.94,0,Samsung Galaxy A26 5G,2026-04-30 20:01:33,2026-04-30,2026-04,20,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,3.92,0,Samsung Galaxy A26 5G,2026-04-30 20:01:34,2026-04-30,2026-04,20,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,3.87,0,Samsung Galaxy A26 5G,2026-04-30 20:01:57,2026-04-30,2026-04,20,Thursday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),1000.0,,0,Samsung Galaxy A26 5G,2026-04-30 23:18:18,2026-04-30,2026-04,23,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-05-02 04:18:39,2026-05-02,2026-05,4,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-05-02 04:18:45,2026-05-02,2026-05,4,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-05-02 04:18:49,2026-05-02,2026-05,4,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-05-02 04:18:50,2026-05-02,2026-05,4,Saturday
+Kalina,3096,4128,Pionowe,,,Przedni (Selfie),640.0,,0,Samsung Galaxy A26 5G,2026-05-03 05:00:36,2026-05-03,2026-05,5,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,5.32,0,Samsung Galaxy A26 5G,2026-05-03 19:01:09,2026-05-03,2026-05,19,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.02,0,Samsung Galaxy A26 5G,2026-05-09 16:37:26,2026-05-09,2026-05,16,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-05-12 17:04:48,2026-05-12,2026-05,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,3.03,0,Samsung Galaxy A26 5G,2026-05-18 13:32:56,2026-05-18,2026-05,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.57,0,Samsung Galaxy A26 5G,2026-05-23 19:55:37,2026-05-23,2026-05,19,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,32.0,4.07,0,Samsung Galaxy A26 5G,2026-05-23 20:15:28,2026-05-23,2026-05,20,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,2500.0,,0,Samsung Galaxy A26 5G,2026-05-23 21:42:50,2026-05-23,2026-05,21,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-05-23 21:43:02,2026-05-23,2026-05,21,Saturday
+Kalina,3096,4128,Pionowe,,,Przedni (Selfie),640.0,,0,Samsung Galaxy A26 5G,2026-05-27 20:56:08,2026-05-27,2026-05,20,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.89,0,Samsung Galaxy A26 5G,2026-05-27 20:58:00,2026-05-27,2026-05,20,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.78,0,Samsung Galaxy A26 5G,2026-05-27 20:58:07,2026-05-27,2026-05,20,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,0.95,0,Samsung Galaxy A26 5G,2026-05-27 20:58:31,2026-05-27,2026-05,20,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,1000.0,,0,Samsung Galaxy A26 5G,2026-05-29 01:20:51,2026-05-29,2026-05,1,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,0.26,0,Samsung Galaxy A26 5G,2026-05-31 03:33:44,2026-05-31,2026-05,3,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.37,0,Samsung Galaxy A26 5G,2026-06-02 20:22:38,2026-06-02,2026-06,20,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,2.13,0,Samsung Galaxy A26 5G,2026-06-25 18:49:40,2026-06-25,2026-06,18,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,9.79,0,Samsung Galaxy A26 5G,2026-07-01 13:52:40,2026-07-01,2026-07,13,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,9.53,0,Samsung Galaxy A26 5G,2026-07-01 13:52:43,2026-07-01,2026-07,13,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,9.5,0,Samsung Galaxy A26 5G,2026-07-01 13:52:45,2026-07-01,2026-07,13,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.54,0,Samsung Galaxy A26 5G,2026-07-01 13:52:48,2026-07-01,2026-07,13,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,9.16,0,Samsung Galaxy A26 5G,2026-07-01 14:00:24,2026-07-01,2026-07,14,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,9.0,0,Samsung Galaxy A26 5G,2026-07-01 14:00:28,2026-07-01,2026-07,14,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.69,0,Samsung Galaxy A26 5G,2026-07-01 14:35:21,2026-07-01,2026-07,14,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.24,0,Samsung Galaxy A26 5G,2026-07-01 15:09:18,2026-07-01,2026-07,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-01 19:40:56,2026-07-01,2026-07,19,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,5.74,0,Samsung Galaxy A26 5G,2026-07-01 22:25:50,2026-07-01,2026-07,22,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,6.08,0,Samsung Galaxy A26 5G,2026-07-01 22:25:54,2026-07-01,2026-07,22,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,4.01,0,Samsung Galaxy A26 5G,2026-07-01 22:53:10,2026-07-01,2026-07,22,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,100.0,4.07,0,Samsung Galaxy A26 5G,2026-07-01 22:53:19,2026-07-01,2026-07,22,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,64.0,4.46,0,Samsung Galaxy A26 5G,2026-07-01 22:53:21,2026-07-01,2026-07,22,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,80.0,4.31,0,Samsung Galaxy A26 5G,2026-07-01 22:53:23,2026-07-01,2026-07,22,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,6.1,0,Samsung Galaxy A26 5G,2026-07-02 16:40:47,2026-07-02,2026-07,16,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.14,0,Samsung Galaxy A26 5G,2026-07-02 16:40:50,2026-07-02,2026-07,16,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.31,0,Samsung Galaxy A26 5G,2026-07-02 16:40:57,2026-07-02,2026-07,16,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.31,0,Samsung Galaxy A26 5G,2026-07-02 16:40:59,2026-07-02,2026-07,16,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.93,0,Samsung Galaxy A26 5G,2026-07-02 16:43:57,2026-07-02,2026-07,16,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.41,0,Samsung Galaxy A26 5G,2026-07-02 16:44:00,2026-07-02,2026-07,16,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.64,0,Samsung Galaxy A26 5G,2026-07-02 19:38:28,2026-07-02,2026-07,19,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.08,0,Samsung Galaxy A26 5G,2026-07-02 20:05:43,2026-07-02,2026-07,20,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.26,0,Samsung Galaxy A26 5G,2026-07-02 20:07:12,2026-07-02,2026-07,20,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.22,0,Samsung Galaxy A26 5G,2026-07-02 20:07:14,2026-07-02,2026-07,20,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-02 20:17:13,2026-07-02,2026-07,20,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.35,0,Samsung Galaxy A26 5G,2026-07-02 20:25:58,2026-07-02,2026-07,20,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.26,0,Samsung Galaxy A26 5G,2026-07-02 20:25:59,2026-07-02,2026-07,20,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,32.0,4.05,0,Samsung Galaxy A26 5G,2026-07-02 20:26:00,2026-07-02,2026-07,20,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.38,0,Samsung Galaxy A26 5G,2026-07-02 20:26:02,2026-07-02,2026-07,20,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,1.64,0,Samsung Galaxy A26 5G,2026-07-02 20:26:30,2026-07-02,2026-07,20,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-07-02 21:18:51,2026-07-02,2026-07,21,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-02 21:18:57,2026-07-02,2026-07,21,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-02 21:18:59,2026-07-02,2026-07,21,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-02 21:18:59,2026-07-02,2026-07,21,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.22,0,Samsung Galaxy A26 5G,2026-07-02 21:19:06,2026-07-02,2026-07,21,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.81,0,Samsung Galaxy A26 5G,2026-07-02 22:35:11,2026-07-02,2026-07,22,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-02 22:47:30,2026-07-02,2026-07,22,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-07-02 22:47:34,2026-07-02,2026-07,22,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,400.0,0.04,0,Samsung Galaxy A26 5G,2026-07-02 22:47:36,2026-07-02,2026-07,22,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.16,0,Samsung Galaxy A26 5G,2026-07-02 23:01:31,2026-07-02,2026-07,23,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.45,0,Samsung Galaxy A26 5G,2026-07-04 15:19:41,2026-07-04,2026-07,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.15,0,Samsung Galaxy A26 5G,2026-07-04 15:19:42,2026-07-04,2026-07,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-07-05 15:42:41,2026-07-05,2026-07,15,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-06 19:48:43,2026-07-06,2026-07,19,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-06 19:48:44,2026-07-06,2026-07,19,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-07-06 19:48:46,2026-07-06,2026-07,19,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-07-06 19:48:47,2026-07-06,2026-07,19,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-07-06 19:48:48,2026-07-06,2026-07,19,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-06 19:48:50,2026-07-06,2026-07,19,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2500.0,,0,Samsung Galaxy A26 5G,2026-07-06 20:50:15,2026-07-06,2026-07,20,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2500.0,,0,Samsung Galaxy A26 5G,2026-07-06 20:50:17,2026-07-06,2026-07,20,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,3200.0,,0,Samsung Galaxy A26 5G,2026-07-07 02:20:31,2026-07-07,2026-07,2,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-07-07 02:20:35,2026-07-07,2026-07,2,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-07-07 02:20:40,2026-07-07,2026-07,2,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,,0,Samsung Galaxy A26 5G,2026-07-07 10:27:44,2026-07-07,2026-07,10,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.48,0,Samsung Galaxy A26 5G,2026-07-07 17:12:05,2026-07-07,2026-07,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.06,0,Samsung Galaxy A26 5G,2026-07-07 17:12:08,2026-07-07,2026-07,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.46,0,Samsung Galaxy A26 5G,2026-07-07 17:12:10,2026-07-07,2026-07,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.92,0,Samsung Galaxy A26 5G,2026-07-07 17:12:16,2026-07-07,2026-07,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.82,0,Samsung Galaxy A26 5G,2026-07-07 17:59:19,2026-07-07,2026-07,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.23,0,Samsung Galaxy A26 5G,2026-07-07 22:01:49,2026-07-07,2026-07,22,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.56,0,Samsung Galaxy A26 5G,2026-07-07 22:01:51,2026-07-07,2026-07,22,Tuesday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,4.59,0,Samsung Galaxy A26 5G,2026-07-07 22:02:01,2026-07-07,2026-07,22,Tuesday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,4.54,0,Samsung Galaxy A26 5G,2026-07-07 22:02:03,2026-07-07,2026-07,22,Tuesday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,4.75,0,Samsung Galaxy A26 5G,2026-07-07 22:02:08,2026-07-07,2026-07,22,Tuesday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),125.0,3.39,0,Samsung Galaxy A26 5G,2026-07-07 22:02:11,2026-07-07,2026-07,22,Tuesday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),80.0,3.03,0,Samsung Galaxy A26 5G,2026-07-07 22:02:16,2026-07-07,2026-07,22,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,5.39,0,Samsung Galaxy A26 5G,2026-07-07 22:02:24,2026-07-07,2026-07,22,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,5.86,0,Samsung Galaxy A26 5G,2026-07-07 22:02:26,2026-07-07,2026-07,22,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.42,0,Samsung Galaxy A26 5G,2026-07-07 22:33:34,2026-07-07,2026-07,22,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.18,0,Samsung Galaxy A26 5G,2026-07-07 22:33:37,2026-07-07,2026-07,22,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.31,0,Samsung Galaxy A26 5G,2026-07-07 22:33:43,2026-07-07,2026-07,22,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.05,0,Samsung Galaxy A26 5G,2026-07-07 22:33:45,2026-07-07,2026-07,22,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.7,0,Samsung Galaxy A26 5G,2026-07-07 22:40:38,2026-07-07,2026-07,22,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-07-07 22:44:06,2026-07-07,2026-07,22,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-07-07 23:09:51,2026-07-07,2026-07,23,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-07 23:09:53,2026-07-07,2026-07,23,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-07 23:09:54,2026-07-07,2026-07,23,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-07 23:09:55,2026-07-07,2026-07,23,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-07 23:09:56,2026-07-07,2026-07,23,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.93,0,Samsung Galaxy A26 5G,2026-07-08 14:42:58,2026-07-08,2026-07,14,Wednesday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),200.0,1.6,0,Samsung Galaxy A26 5G,2026-07-08 14:43:02,2026-07-08,2026-07,14,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,320.0,1.11,0,Samsung Galaxy A26 5G,2026-07-08 15:01:45,2026-07-08,2026-07,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.14,0,Samsung Galaxy A26 5G,2026-07-08 15:01:50,2026-07-08,2026-07,15,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-08 15:36:17,2026-07-08,2026-07,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-08 15:36:20,2026-07-08,2026-07,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-07-08 15:38:47,2026-07-08,2026-07,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-08 15:38:51,2026-07-08,2026-07,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-07-08 15:38:53,2026-07-08,2026-07,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-08 16:06:17,2026-07-08,2026-07,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-08 16:06:21,2026-07-08,2026-07,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-08 16:06:24,2026-07-08,2026-07,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-08 16:06:25,2026-07-08,2026-07,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-08 16:06:33,2026-07-08,2026-07,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-08 16:06:39,2026-07-08,2026-07,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.82,0,Samsung Galaxy A26 5G,2026-07-08 17:54:56,2026-07-08,2026-07,17,Wednesday
+Kalina,5200,3888,Poziome,,,Tylny,100.0,1.0,0,Samsung,2026-07-08 18:41:07,2026-07-08,2026-07,18,Wednesday
+Kalina,5200,3888,Poziome,,,Tylny,100.0,1.0,0,Samsung,2026-07-08 18:41:14,2026-07-08,2026-07,18,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.75,0,Samsung Galaxy A26 5G,2026-07-09 13:24:38,2026-07-09,2026-07,13,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.69,0,Samsung Galaxy A26 5G,2026-07-09 13:25:48,2026-07-09,2026-07,13,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.94,0,Samsung Galaxy A26 5G,2026-07-09 13:27:43,2026-07-09,2026-07,13,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.55,0,Samsung Galaxy A26 5G,2026-07-09 13:39:20,2026-07-09,2026-07,13,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.01,0,Samsung Galaxy A26 5G,2026-07-09 13:39:28,2026-07-09,2026-07,13,Thursday
+Kalina,2448,3264,Pionowe,,,Tylny,400.0,,0,Samsung Galaxy A26 5G,2026-07-09 14:52:40,2026-07-09,2026-07,14,Thursday
+Kalina,2448,3264,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-07-09 14:52:43,2026-07-09,2026-07,14,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,3.86,0,Samsung Galaxy A26 5G,2026-07-09 16:15:13,2026-07-09,2026-07,16,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.0,0,Samsung Galaxy A26 5G,2026-07-09 18:36:24,2026-07-09,2026-07,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-07-09 20:13:19,2026-07-09,2026-07,20,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,400.0,0.38,0,Samsung Galaxy A26 5G,2026-07-09 20:13:21,2026-07-09,2026-07,20,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,125.0,3.42,0,Samsung Galaxy A26 5G,2026-07-09 22:35:09,2026-07-09,2026-07,22,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,,0,Samsung Galaxy A26 5G,2026-07-10 00:03:33,2026-07-10,2026-07,0,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,,0,Samsung Galaxy A26 5G,2026-07-10 00:03:34,2026-07-10,2026-07,0,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,,0,Samsung Galaxy A26 5G,2026-07-10 00:03:50,2026-07-10,2026-07,0,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-10 02:51:19,2026-07-10,2026-07,2,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-07-10 02:59:51,2026-07-10,2026-07,2,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-07-10 02:59:53,2026-07-10,2026-07,2,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-10 03:02:56,2026-07-10,2026-07,3,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.74,0,Samsung Galaxy A26 5G,2026-07-10 19:55:39,2026-07-10,2026-07,19,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,6.86,0,Samsung Galaxy A26 5G,2026-07-10 20:18:22,2026-07-10,2026-07,20,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.36,0,Samsung Galaxy A26 5G,2026-07-10 20:18:25,2026-07-10,2026-07,20,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.82,0,Samsung Galaxy A26 5G,2026-07-10 20:18:27,2026-07-10,2026-07,20,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.99,0,Samsung Galaxy A26 5G,2026-07-10 22:02:37,2026-07-10,2026-07,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.92,0,Samsung Galaxy A26 5G,2026-07-10 22:02:50,2026-07-10,2026-07,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.67,0,Samsung Galaxy A26 5G,2026-07-11 12:07:18,2026-07-11,2026-07,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-07-13 23:04:23,2026-07-13,2026-07,23,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.35,0,Samsung Galaxy A26 5G,2026-07-14 12:02:06,2026-07-14,2026-07,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.03,0,Samsung Galaxy A26 5G,2026-07-14 15:21:56,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.01,0,Samsung Galaxy A26 5G,2026-07-14 15:21:58,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.45,0,Samsung Galaxy A26 5G,2026-07-14 15:23:04,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.52,0,Samsung Galaxy A26 5G,2026-07-14 15:23:22,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.23,0,Samsung Galaxy A26 5G,2026-07-14 15:23:52,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.91,0,Samsung Galaxy A26 5G,2026-07-14 15:24:33,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.94,0,Samsung Galaxy A26 5G,2026-07-14 15:24:36,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.24,0,Samsung Galaxy A26 5G,2026-07-14 15:26:06,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.25,0,Samsung Galaxy A26 5G,2026-07-14 15:26:08,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.85,0,Samsung Galaxy A26 5G,2026-07-14 15:26:42,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.87,0,Samsung Galaxy A26 5G,2026-07-14 15:31:33,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.36,0,Samsung Galaxy A26 5G,2026-07-14 15:33:18,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.33,0,Samsung Galaxy A26 5G,2026-07-14 15:33:44,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.76,0,Samsung Galaxy A26 5G,2026-07-14 15:44:29,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.73,0,Samsung Galaxy A26 5G,2026-07-14 15:49:41,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.1,0,Samsung Galaxy A26 5G,2026-07-14 15:49:43,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.74,0,Samsung Galaxy A26 5G,2026-07-14 15:51:22,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.79,0,Samsung Galaxy A26 5G,2026-07-14 15:54:16,2026-07-14,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.23,0,Samsung Galaxy A26 5G,2026-07-14 16:26:06,2026-07-14,2026-07,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.36,0,Samsung Galaxy A26 5G,2026-07-14 16:26:08,2026-07-14,2026-07,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.08,0,Samsung Galaxy A26 5G,2026-07-14 16:34:07,2026-07-14,2026-07,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.24,0,Samsung Galaxy A26 5G,2026-07-14 16:35:44,2026-07-14,2026-07,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.73,0,Samsung Galaxy A26 5G,2026-07-14 16:41:13,2026-07-14,2026-07,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.68,0,Samsung Galaxy A26 5G,2026-07-14 16:41:15,2026-07-14,2026-07,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,0.45,0,Samsung Galaxy A26 5G,2026-07-14 16:46:44,2026-07-14,2026-07,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,9.0,0,Samsung Galaxy A26 5G,2026-07-14 16:53:26,2026-07-14,2026-07,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.82,0,Samsung Galaxy A26 5G,2026-07-14 16:53:27,2026-07-14,2026-07,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.38,0,Samsung Galaxy A26 5G,2026-07-14 16:53:29,2026-07-14,2026-07,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,25.0,4.64,0,Samsung Galaxy A26 5G,2026-07-15 14:19:02,2026-07-15,2026-07,14,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,25.0,4.76,0,Samsung Galaxy A26 5G,2026-07-15 14:19:03,2026-07-15,2026-07,14,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.85,0,Samsung Galaxy A26 5G,2026-07-16 09:49:17,2026-07-16,2026-07,9,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,2.09,0,Samsung Galaxy A26 5G,2026-07-16 09:49:20,2026-07-16,2026-07,9,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.26,0,Samsung Galaxy A26 5G,2026-07-16 09:49:21,2026-07-16,2026-07,9,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.36,0,Samsung Galaxy A26 5G,2026-07-16 10:10:58,2026-07-16,2026-07,10,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.25,0,Samsung Galaxy A26 5G,2026-07-16 10:11:02,2026-07-16,2026-07,10,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.15,0,Samsung Galaxy A26 5G,2026-07-16 15:21:08,2026-07-16,2026-07,15,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,9.11,0,Samsung Galaxy A26 5G,2026-07-16 15:21:11,2026-07-16,2026-07,15,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,3.51,0,Samsung Galaxy A26 5G,2026-07-16 18:26:44,2026-07-16,2026-07,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.26,0,Samsung Galaxy A26 5G,2026-07-16 19:17:06,2026-07-16,2026-07,19,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,400.0,1.23,0,Samsung Galaxy A26 5G,2026-07-16 19:33:25,2026-07-16,2026-07,19,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,200.0,1.69,0,Samsung Galaxy A26 5G,2026-07-16 19:33:27,2026-07-16,2026-07,19,Thursday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),1250.0,,0,Samsung Galaxy A26 5G,2026-07-20 23:15:25,2026-07-20,2026-07,23,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,250.0,1.37,0,Samsung Galaxy A26 5G,2026-07-21 12:09:55,2026-07-21,2026-07,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-07-21 15:29:14,2026-07-21,2026-07,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.85,0,Samsung Galaxy A26 5G,2026-07-22 17:38:42,2026-07-22,2026-07,17,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.66,0,Samsung Galaxy A26 5G,2026-07-22 17:38:44,2026-07-22,2026-07,17,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.58,0,Samsung Galaxy A26 5G,2026-07-22 17:38:45,2026-07-22,2026-07,17,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.77,0,Samsung Galaxy A26 5G,2026-07-22 17:38:49,2026-07-22,2026-07,17,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.68,0,Samsung Galaxy A26 5G,2026-07-22 17:38:50,2026-07-22,2026-07,17,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.88,0,Samsung Galaxy A26 5G,2026-07-22 17:38:56,2026-07-22,2026-07,17,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.26,0,Samsung Galaxy A26 5G,2026-07-22 17:39:03,2026-07-22,2026-07,17,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.1,0,Samsung Galaxy A26 5G,2026-07-22 17:39:04,2026-07-22,2026-07,17,Wednesday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),64.0,4.41,0,Samsung Galaxy A26 5G,2026-07-22 17:43:43,2026-07-22,2026-07,17,Wednesday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),80.0,4.08,0,Samsung Galaxy A26 5G,2026-07-22 17:43:43,2026-07-22,2026-07,17,Wednesday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),100.0,3.78,0,Samsung Galaxy A26 5G,2026-07-22 17:43:44,2026-07-22,2026-07,17,Wednesday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,5.03,0,Samsung Galaxy A26 5G,2026-07-22 17:43:48,2026-07-22,2026-07,17,Wednesday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,4.74,0,Samsung Galaxy A26 5G,2026-07-22 17:43:50,2026-07-22,2026-07,17,Wednesday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),80.0,4.21,0,Samsung Galaxy A26 5G,2026-07-22 17:43:52,2026-07-22,2026-07,17,Wednesday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,4.38,0,Samsung Galaxy A26 5G,2026-07-22 17:43:53,2026-07-22,2026-07,17,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.21,0,Samsung Galaxy A26 5G,2026-07-23 15:04:20,2026-07-23,2026-07,15,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,0.17,0,Samsung Galaxy A26 5G,2026-07-23 15:07:14,2026-07-23,2026-07,15,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.64,0,Samsung Galaxy A26 5G,2026-07-23 19:11:23,2026-07-23,2026-07,19,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.64,0,Samsung Galaxy A26 5G,2026-07-23 19:11:24,2026-07-23,2026-07,19,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.55,0,Samsung Galaxy A26 5G,2026-07-23 19:11:33,2026-07-23,2026-07,19,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,32.0,4.6,0,Samsung Galaxy A26 5G,2026-07-27 13:53:08,2026-07-27,2026-07,13,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,25.0,6.96,0,Samsung Galaxy A26 5G,2026-07-27 20:26:34,2026-07-27,2026-07,20,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,9.0,0,Samsung Galaxy A26 5G,2026-07-29 13:00:08,2026-07-29,2026-07,13,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,25.0,7.96,0,Samsung Galaxy A26 5G,2026-07-29 13:02:03,2026-07-29,2026-07,13,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.76,0,Samsung Galaxy A26 5G,2026-07-29 15:08:04,2026-07-29,2026-07,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,5.71,0,Samsung Galaxy A26 5G,2026-07-30 07:26:03,2026-07-30,2026-07,7,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,5.72,0,Samsung Galaxy A26 5G,2026-07-30 07:26:07,2026-07-30,2026-07,7,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.91,0,Samsung Galaxy A26 5G,2026-07-30 07:26:10,2026-07-30,2026-07,7,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,5.81,0,Samsung Galaxy A26 5G,2026-07-30 07:26:13,2026-07-30,2026-07,7,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.28,0,Samsung Galaxy A26 5G,2026-07-30 08:28:16,2026-07-30,2026-07,8,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-31 19:30:52,2026-07-31,2026-07,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-31 19:30:55,2026-07-31,2026-07,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-31 19:30:56,2026-07-31,2026-07,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-31 19:30:58,2026-07-31,2026-07,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-31 19:31:14,2026-07-31,2026-07,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-31 19:31:15,2026-07-31,2026-07,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-31 19:31:16,2026-07-31,2026-07,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-31 19:31:17,2026-07-31,2026-07,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-31 19:31:18,2026-07-31,2026-07,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-31 19:31:19,2026-07-31,2026-07,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-07-31 19:31:19,2026-07-31,2026-07,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.5,0,Samsung Galaxy A26 5G,2026-08-06 16:16:18,2026-08-06,2026-08,16,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.03,0,Samsung Galaxy A26 5G,2026-08-09 19:15:32,2026-08-09,2026-08,19,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,9.21,0,Samsung Galaxy A26 5G,2026-08-11 14:07:26,2026-08-11,2026-08,14,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.35,0,Samsung Galaxy A26 5G,2026-08-20 11:05:33,2026-08-20,2026-08,11,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.12,0,Samsung Galaxy A26 5G,2026-08-20 11:05:39,2026-08-20,2026-08,11,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,4.98,0,Samsung Galaxy A26 5G,2026-08-20 11:57:24,2026-08-20,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.15,0,Samsung Galaxy A26 5G,2026-08-20 12:20:19,2026-08-20,2026-08,12,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.04,0,Samsung Galaxy A26 5G,2026-08-20 12:20:23,2026-08-20,2026-08,12,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.96,0,Samsung Galaxy A26 5G,2026-08-20 12:20:34,2026-08-20,2026-08,12,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.01,0,Samsung Galaxy A26 5G,2026-08-20 12:20:38,2026-08-20,2026-08,12,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.29,0,Samsung Galaxy A26 5G,2026-08-20 12:20:49,2026-08-20,2026-08,12,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.18,0,Samsung Galaxy A26 5G,2026-08-20 12:20:51,2026-08-20,2026-08,12,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.93,0,Samsung Galaxy A26 5G,2026-08-20 12:22:22,2026-08-20,2026-08,12,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.99,0,Samsung Galaxy A26 5G,2026-08-20 12:22:23,2026-08-20,2026-08,12,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.99,0,Samsung Galaxy A26 5G,2026-08-20 12:22:24,2026-08-20,2026-08,12,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.56,0,Samsung Galaxy A26 5G,2026-08-20 12:22:34,2026-08-20,2026-08,12,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.54,0,Samsung Galaxy A26 5G,2026-08-20 12:22:39,2026-08-20,2026-08,12,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.64,0,Samsung Galaxy A26 5G,2026-08-20 12:22:44,2026-08-20,2026-08,12,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.4,0,Samsung Galaxy A26 5G,2026-08-20 16:49:05,2026-08-20,2026-08,16,Thursday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,5.71,0,Samsung Galaxy A26 5G,2026-08-27 11:30:59,2026-08-27,2026-08,11,Thursday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,5.72,0,Samsung Galaxy A26 5G,2026-08-27 11:31:01,2026-08-27,2026-08,11,Thursday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,5.78,0,Samsung Galaxy A26 5G,2026-08-27 11:31:02,2026-08-27,2026-08,11,Thursday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,6.52,0,Samsung Galaxy A26 5G,2026-08-27 11:31:06,2026-08-27,2026-08,11,Thursday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,7.09,0,Samsung Galaxy A26 5G,2026-08-27 11:31:08,2026-08-27,2026-08,11,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.16,0,Samsung Galaxy A26 5G,2026-08-27 11:31:13,2026-08-27,2026-08,11,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.46,0,Samsung Galaxy A26 5G,2026-08-27 11:31:15,2026-08-27,2026-08,11,Thursday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,6.41,0,Samsung Galaxy A26 5G,2026-08-27 11:33:03,2026-08-27,2026-08,11,Thursday
+Kalina,3408,2556,Poziome,,,Przedni (Selfie),64.0,6.13,0,Samsung Galaxy A26 5G,2026-08-27 11:33:04,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.79,0,Samsung Galaxy A26 5G,2026-08-27 11:35:22,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.81,0,Samsung Galaxy A26 5G,2026-08-27 11:35:24,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.82,0,Samsung Galaxy A26 5G,2026-08-27 11:35:25,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.84,0,Samsung Galaxy A26 5G,2026-08-27 11:35:26,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.81,0,Samsung Galaxy A26 5G,2026-08-27 11:35:27,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.64,0,Samsung Galaxy A26 5G,2026-08-27 11:35:29,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.55,0,Samsung Galaxy A26 5G,2026-08-27 11:35:30,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.44,0,Samsung Galaxy A26 5G,2026-08-27 11:35:30,2026-08-27,2026-08,11,Thursday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,7.47,0,Samsung Galaxy A26 5G,2026-08-27 11:35:55,2026-08-27,2026-08,11,Thursday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,7.44,0,Samsung Galaxy A26 5G,2026-08-27 11:35:57,2026-08-27,2026-08,11,Thursday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,7.41,0,Samsung Galaxy A26 5G,2026-08-27 11:35:58,2026-08-27,2026-08,11,Thursday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,7.26,0,Samsung Galaxy A26 5G,2026-08-27 11:36:22,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.14,0,Samsung Galaxy A26 5G,2026-08-27 11:36:26,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.03,0,Samsung Galaxy A26 5G,2026-08-27 11:36:34,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.08,0,Samsung Galaxy A26 5G,2026-08-27 11:36:35,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.08,0,Samsung Galaxy A26 5G,2026-08-27 11:36:36,2026-08-27,2026-08,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.04,0,Samsung Galaxy A26 5G,2026-08-27 11:36:41,2026-08-27,2026-08,11,Thursday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,7.06,0,Samsung Galaxy A26 5G,2026-08-27 11:36:50,2026-08-27,2026-08,11,Thursday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.98,0,Samsung Galaxy A26 5G,2026-08-27 11:36:51,2026-08-27,2026-08,11,Thursday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.92,0,Samsung Galaxy A26 5G,2026-08-27 11:36:51,2026-08-27,2026-08,11,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,4.7,0,Samsung Galaxy A26 5G,2026-08-27 17:25:45,2026-08-27,2026-08,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,2.69,0,Samsung Galaxy A26 5G,2026-08-27 18:30:31,2026-08-27,2026-08,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,3.84,0,Samsung Galaxy A26 5G,2026-08-28 12:01:58,2026-08-28,2026-08,12,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,3.84,0,Samsung Galaxy A26 5G,2026-08-28 12:02:00,2026-08-28,2026-08,12,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,3.84,0,Samsung Galaxy A26 5G,2026-08-28 12:02:01,2026-08-28,2026-08,12,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,3.84,0,Samsung Galaxy A26 5G,2026-08-28 12:02:02,2026-08-28,2026-08,12,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,3.7,0,Samsung Galaxy A26 5G,2026-08-28 12:02:06,2026-08-28,2026-08,12,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,3.7,0,Samsung Galaxy A26 5G,2026-08-28 12:02:07,2026-08-28,2026-08,12,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,10.53,0,Samsung Galaxy A26 5G,2026-08-29 07:30:20,2026-08-29,2026-08,7,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,10.62,0,Samsung Galaxy A26 5G,2026-08-29 07:30:25,2026-08-29,2026-08,7,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,10.11,0,Samsung Galaxy A26 5G,2026-08-29 07:35:51,2026-08-29,2026-08,7,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,10.19,0,Samsung Galaxy A26 5G,2026-08-29 07:40:09,2026-08-29,2026-08,7,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,10.14,0,Samsung Galaxy A26 5G,2026-08-29 07:41:17,2026-08-29,2026-08,7,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,64.0,4.2,0,Samsung Galaxy A26 5G,2026-08-29 09:12:00,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.41,0,Samsung Galaxy A26 5G,2026-08-29 09:14:20,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.5,0,Samsung Galaxy A26 5G,2026-08-29 09:14:21,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.15,0,Samsung Galaxy A26 5G,2026-08-29 09:15:14,2026-08-29,2026-08,9,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.05,0,Samsung Galaxy A26 5G,2026-08-29 09:23:31,2026-08-29,2026-08,9,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.95,0,Samsung Galaxy A26 5G,2026-08-29 09:23:40,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.04,0,Samsung Galaxy A26 5G,2026-08-29 09:30:01,2026-08-29,2026-08,9,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.14,0,Samsung Galaxy A26 5G,2026-08-29 09:30:03,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,5.0,0,Samsung Galaxy A26 5G,2026-08-29 09:30:35,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,50.0,4.81,0,Samsung Galaxy A26 5G,2026-08-29 09:30:41,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,5.73,0,Samsung Galaxy A26 5G,2026-08-29 09:31:01,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.37,0,Samsung Galaxy A26 5G,2026-08-29 09:32:13,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.87,0,Samsung Galaxy A26 5G,2026-08-29 09:32:16,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,3.08,0,Samsung Galaxy A26 5G,2026-08-29 09:33:02,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,9.17,0,Samsung Galaxy A26 5G,2026-08-29 09:39:18,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.95,0,Samsung Galaxy A26 5G,2026-08-29 09:39:28,2026-08-29,2026-08,9,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,125.0,3.23,0,Samsung Galaxy A26 5G,2026-08-29 10:55:49,2026-08-29,2026-08,10,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.17,0,Samsung Galaxy A26 5G,2026-08-29 11:10:24,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.43,0,Samsung Galaxy A26 5G,2026-08-29 11:28:40,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.57,0,Samsung Galaxy A26 5G,2026-08-29 11:28:55,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,9.8,0,Samsung Galaxy A26 5G,2026-08-29 11:34:49,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,4.35,0,Samsung Galaxy A26 5G,2026-08-29 11:36:14,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,4.41,0,Samsung Galaxy A26 5G,2026-08-29 11:36:17,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,9.02,0,Samsung Galaxy A26 5G,2026-08-29 11:38:51,2026-08-29,2026-08,11,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.77,0,Samsung Galaxy A26 5G,2026-08-29 11:40:02,2026-08-29,2026-08,11,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.59,0,Samsung Galaxy A26 5G,2026-08-29 11:40:03,2026-08-29,2026-08,11,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.6,0,Samsung Galaxy A26 5G,2026-08-29 11:40:06,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.26,0,Samsung Galaxy A26 5G,2026-08-29 11:42:16,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,4.8,0,Samsung Galaxy A26 5G,2026-08-29 11:42:21,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,4.55,0,Samsung Galaxy A26 5G,2026-08-29 11:42:22,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.43,0,Samsung Galaxy A26 5G,2026-08-29 11:42:34,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.39,0,Samsung Galaxy A26 5G,2026-08-29 11:42:35,2026-08-29,2026-08,11,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,4.87,0,Samsung Galaxy A26 5G,2026-08-29 11:44:45,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.95,0,Samsung Galaxy A26 5G,2026-08-29 11:49:03,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.1,0,Samsung Galaxy A26 5G,2026-08-29 11:49:05,2026-08-29,2026-08,11,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.44,0,Samsung Galaxy A26 5G,2026-08-29 12:10:59,2026-08-29,2026-08,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.33,0,Samsung Galaxy A26 5G,2026-08-29 12:16:52,2026-08-29,2026-08,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.82,0,Samsung Galaxy A26 5G,2026-08-29 12:17:31,2026-08-29,2026-08,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.96,0,Samsung Galaxy A26 5G,2026-08-29 12:17:32,2026-08-29,2026-08,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.07,0,Samsung Galaxy A26 5G,2026-08-29 12:17:33,2026-08-29,2026-08,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.91,0,Samsung Galaxy A26 5G,2026-08-29 12:17:34,2026-08-29,2026-08,12,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.5,0,Samsung Galaxy A26 5G,2026-08-29 12:17:56,2026-08-29,2026-08,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.37,0,Samsung Galaxy A26 5G,2026-08-29 12:41:03,2026-08-29,2026-08,12,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,9.19,0,Samsung Galaxy A26 5G,2026-08-29 13:16:55,2026-08-29,2026-08,13,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,9.32,0,Samsung Galaxy A26 5G,2026-08-29 13:17:01,2026-08-29,2026-08,13,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.3,0,Samsung Galaxy A26 5G,2026-08-29 13:17:02,2026-08-29,2026-08,13,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.24,0,Samsung Galaxy A26 5G,2026-08-29 13:19:10,2026-08-29,2026-08,13,Saturday
+Kalina,2448,3264,Pionowe,,,Tylny,40.0,8.8,0,Samsung Galaxy A26 5G,2026-08-29 13:19:31,2026-08-29,2026-08,13,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.13,0,Samsung Galaxy A26 5G,2026-08-29 13:19:34,2026-08-29,2026-08,13,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,4.39,0,Samsung Galaxy A26 5G,2026-08-29 18:32:44,2026-08-29,2026-08,18,Saturday
+Kalina,2296,4080,Pionowe,,,Tylny,250.0,1.1,0,Samsung Galaxy A26 5G,2026-08-29 18:35:49,2026-08-29,2026-08,18,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,320.0,0.85,0,Samsung Galaxy A26 5G,2026-08-29 18:35:56,2026-08-29,2026-08,18,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,32.0,4.28,0,Samsung Galaxy A26 5G,2026-08-29 18:43:10,2026-08-29,2026-08,18,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,2.65,0,Samsung Galaxy A26 5G,2026-08-29 18:43:14,2026-08-29,2026-08,18,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.07,0,Samsung Galaxy A26 5G,2026-08-29 19:23:44,2026-08-29,2026-08,19,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,125.0,1.22,0,Samsung Galaxy A26 5G,2026-08-29 19:24:22,2026-08-29,2026-08,19,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,3.33,0,Samsung Galaxy A26 5G,2026-08-30 11:22:47,2026-08-30,2026-08,11,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.46,0,Samsung Galaxy A26 5G,2026-08-30 12:08:11,2026-08-30,2026-08,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.87,0,Samsung Galaxy A26 5G,2026-08-30 12:15:28,2026-08-30,2026-08,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.95,0,Samsung Galaxy A26 5G,2026-08-30 12:15:38,2026-08-30,2026-08,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.84,0,Samsung Galaxy A26 5G,2026-08-30 12:32:59,2026-08-30,2026-08,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.17,0,Samsung Galaxy A26 5G,2026-08-30 12:33:24,2026-08-30,2026-08,12,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.36,0,Samsung Galaxy A26 5G,2026-08-30 12:39:28,2026-08-30,2026-08,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.51,0,Samsung Galaxy A26 5G,2026-08-30 12:48:59,2026-08-30,2026-08,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.52,0,Samsung Galaxy A26 5G,2026-08-30 12:49:02,2026-08-30,2026-08,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.67,0,Samsung Galaxy A26 5G,2026-08-30 12:53:50,2026-08-30,2026-08,12,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.39,0,Samsung Galaxy A26 5G,2026-08-30 13:01:42,2026-08-30,2026-08,13,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.54,0,Samsung Galaxy A26 5G,2026-08-30 13:09:49,2026-08-30,2026-08,13,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.88,0,Samsung Galaxy A26 5G,2026-08-30 13:09:53,2026-08-30,2026-08,13,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.16,0,Samsung Galaxy A26 5G,2026-08-30 13:49:00,2026-08-30,2026-08,13,Sunday
+Kalina,4080,3060,Poziome,,,Tylny,20.0,7.98,0,Samsung Galaxy A26 5G,2026-08-30 13:49:05,2026-08-30,2026-08,13,Sunday
+Kalina,4080,3060,Poziome,,,Tylny,20.0,7.5,0,Samsung Galaxy A26 5G,2026-08-30 13:49:08,2026-08-30,2026-08,13,Sunday
+Kalina,4080,3060,Poziome,,,Tylny,20.0,7.57,0,Samsung Galaxy A26 5G,2026-08-30 13:49:09,2026-08-30,2026-08,13,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.36,0,Samsung Galaxy A26 5G,2026-08-30 13:49:21,2026-08-30,2026-08,13,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.87,0,Samsung Galaxy A26 5G,2026-08-30 13:50:17,2026-08-30,2026-08,13,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.91,0,Samsung Galaxy A26 5G,2026-08-30 13:50:18,2026-08-30,2026-08,13,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.75,0,Samsung Galaxy A26 5G,2026-08-30 13:50:30,2026-08-30,2026-08,13,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,9.36,0,Samsung Galaxy A26 5G,2026-08-30 13:51:05,2026-08-30,2026-08,13,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,9.33,0,Samsung Galaxy A26 5G,2026-08-30 13:51:15,2026-08-30,2026-08,13,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,9.37,0,Samsung Galaxy A26 5G,2026-08-30 13:52:02,2026-08-30,2026-08,13,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.74,0,Samsung Galaxy A26 5G,2026-08-30 13:52:46,2026-08-30,2026-08,13,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.34,0,Samsung Galaxy A26 5G,2026-08-30 13:52:56,2026-08-30,2026-08,13,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.97,0,Samsung Galaxy A26 5G,2026-08-30 13:52:59,2026-08-30,2026-08,13,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.72,0,Samsung Galaxy A26 5G,2026-08-30 13:53:00,2026-08-30,2026-08,13,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.94,0,Samsung Galaxy A26 5G,2026-08-30 13:53:02,2026-08-30,2026-08,13,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,8.51,0,Samsung Galaxy A26 5G,2026-08-30 14:04:57,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.19,0,Samsung Galaxy A26 5G,2026-08-30 14:05:28,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,6.73,0,Samsung Galaxy A26 5G,2026-08-30 14:05:30,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.97,0,Samsung Galaxy A26 5G,2026-08-30 14:05:47,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Tylny,20.0,9.07,0,Samsung Galaxy A26 5G,2026-08-30 14:05:53,2026-08-30,2026-08,14,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.71,0,Samsung Galaxy A26 5G,2026-08-30 14:06:21,2026-08-30,2026-08,14,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.89,0,Samsung Galaxy A26 5G,2026-08-30 14:06:22,2026-08-30,2026-08,14,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.95,0,Samsung Galaxy A26 5G,2026-08-30 14:06:23,2026-08-30,2026-08,14,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.73,0,Samsung Galaxy A26 5G,2026-08-30 14:06:25,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.18,0,Samsung Galaxy A26 5G,2026-08-30 14:07:04,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.91,0,Samsung Galaxy A26 5G,2026-08-30 14:07:10,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Tylny,20.0,9.2,0,Samsung Galaxy A26 5G,2026-08-30 14:09:12,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Tylny,20.0,9.2,0,Samsung Galaxy A26 5G,2026-08-30 14:09:14,2026-08-30,2026-08,14,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,8.49,0,Samsung Galaxy A26 5G,2026-08-30 14:09:21,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.41,0,Samsung Galaxy A26 5G,2026-08-30 14:09:53,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,6.8,0,Samsung Galaxy A26 5G,2026-08-30 14:09:56,2026-08-30,2026-08,14,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,9.1,0,Samsung Galaxy A26 5G,2026-08-30 14:10:56,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.95,0,Samsung Galaxy A26 5G,2026-08-30 14:16:25,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.26,0,Samsung Galaxy A26 5G,2026-08-30 14:18:04,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Tylny,20.0,8.58,0,Samsung Galaxy A26 5G,2026-08-30 14:18:43,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Tylny,20.0,8.76,0,Samsung Galaxy A26 5G,2026-08-30 14:18:50,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.35,0,Samsung Galaxy A26 5G,2026-08-30 14:22:07,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.62,0,Samsung Galaxy A26 5G,2026-08-30 14:22:09,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.16,0,Samsung Galaxy A26 5G,2026-08-30 14:22:15,2026-08-30,2026-08,14,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,6.69,0,Samsung Galaxy A26 5G,2026-08-30 14:22:45,2026-08-30,2026-08,14,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,6.59,0,Samsung Galaxy A26 5G,2026-08-30 14:22:46,2026-08-30,2026-08,14,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,6.55,0,Samsung Galaxy A26 5G,2026-08-30 14:22:47,2026-08-30,2026-08,14,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,6.52,0,Samsung Galaxy A26 5G,2026-08-30 14:22:49,2026-08-30,2026-08,14,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,6.6,0,Samsung Galaxy A26 5G,2026-08-30 14:22:51,2026-08-30,2026-08,14,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.99,0,Samsung Galaxy A26 5G,2026-08-30 14:23:06,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.54,0,Samsung Galaxy A26 5G,2026-08-30 14:28:21,2026-08-30,2026-08,14,Sunday
+Kalina,4080,3060,Poziome,,,Tylny,20.0,8.6,0,Samsung Galaxy A26 5G,2026-08-30 14:28:24,2026-08-30,2026-08,14,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.09,0,Samsung Galaxy A26 5G,2026-08-30 14:39:55,2026-08-30,2026-08,14,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.86,0,Samsung Galaxy A26 5G,2026-08-30 15:24:10,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Tylny,20.0,8.82,0,Samsung Galaxy A26 5G,2026-08-30 15:24:16,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,6.49,0,Samsung Galaxy A26 5G,2026-08-30 15:24:30,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,6.62,0,Samsung Galaxy A26 5G,2026-08-30 15:24:31,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.06,0,Samsung Galaxy A26 5G,2026-08-30 15:24:33,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.16,0,Samsung Galaxy A26 5G,2026-08-30 15:24:34,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,6.01,0,Samsung Galaxy A26 5G,2026-08-30 15:24:44,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,6.23,0,Samsung Galaxy A26 5G,2026-08-30 15:24:47,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,6.19,0,Samsung Galaxy A26 5G,2026-08-30 15:24:48,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,6.18,0,Samsung Galaxy A26 5G,2026-08-30 15:24:50,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,9.12,0,Samsung Galaxy A26 5G,2026-08-30 15:24:57,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,6.09,0,Samsung Galaxy A26 5G,2026-08-30 15:25:03,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,6.08,0,Samsung Galaxy A26 5G,2026-08-30 15:25:05,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,5.87,0,Samsung Galaxy A26 5G,2026-08-30 15:26:06,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,5.92,0,Samsung Galaxy A26 5G,2026-08-30 15:26:08,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,5.85,0,Samsung Galaxy A26 5G,2026-08-30 15:26:10,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,5.84,0,Samsung Galaxy A26 5G,2026-08-30 15:28:26,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,5.89,0,Samsung Galaxy A26 5G,2026-08-30 15:28:28,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,5.84,0,Samsung Galaxy A26 5G,2026-08-30 15:28:30,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,5.88,0,Samsung Galaxy A26 5G,2026-08-30 15:28:34,2026-08-30,2026-08,15,Sunday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),64.0,6.07,0,Samsung Galaxy A26 5G,2026-08-30 15:34:04,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.6,0,Samsung Galaxy A26 5G,2026-08-30 15:34:11,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.6,0,Samsung Galaxy A26 5G,2026-08-30 15:34:12,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.6,0,Samsung Galaxy A26 5G,2026-08-30 15:34:16,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.91,0,Samsung Galaxy A26 5G,2026-08-30 15:34:23,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.83,0,Samsung Galaxy A26 5G,2026-08-30 15:34:24,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.73,0,Samsung Galaxy A26 5G,2026-08-30 15:34:25,2026-08-30,2026-08,15,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.0,0,Samsung Galaxy A26 5G,2026-08-30 15:35:50,2026-08-30,2026-08,15,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.0,0,Samsung Galaxy A26 5G,2026-08-30 15:35:52,2026-08-30,2026-08,15,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.21,0,Samsung Galaxy A26 5G,2026-08-30 15:40:34,2026-08-30,2026-08,15,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.99,0,Samsung Galaxy A26 5G,2026-08-30 16:13:52,2026-08-30,2026-08,16,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.04,0,Samsung Galaxy A26 5G,2026-08-30 16:17:12,2026-08-30,2026-08,16,Sunday
+Kalina,4080,3060,Poziome,,,Tylny,64.0,4.45,0,Samsung Galaxy A26 5G,2026-08-30 16:25:11,2026-08-30,2026-08,16,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.56,0,Samsung Galaxy A26 5G,2026-08-30 16:25:16,2026-08-30,2026-08,16,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.59,0,Samsung Galaxy A26 5G,2026-08-30 16:26:32,2026-08-30,2026-08,16,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.41,0,Samsung Galaxy A26 5G,2026-08-30 16:26:35,2026-08-30,2026-08,16,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,32.0,5.25,0,Samsung Galaxy A26 5G,2026-08-30 16:30:47,2026-08-30,2026-08,16,Sunday
+Kalina,4080,3060,Poziome,,,Tylny,20.0,6.43,0,Samsung Galaxy A26 5G,2026-08-30 16:31:04,2026-08-30,2026-08,16,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.46,0,Samsung Galaxy A26 5G,2026-08-30 16:41:38,2026-08-30,2026-08,16,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,3.04,0,Samsung Galaxy A26 5G,2026-08-30 16:48:32,2026-08-30,2026-08,16,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.38,0,Samsung Galaxy A26 5G,2026-08-30 16:49:22,2026-08-30,2026-08,16,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.62,0,Samsung Galaxy A26 5G,2026-08-30 16:51:17,2026-08-30,2026-08,16,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.57,0,Samsung Galaxy A26 5G,2026-08-30 16:52:28,2026-08-30,2026-08,16,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,64.0,4.07,0,Samsung Galaxy A26 5G,2026-08-30 16:53:46,2026-08-30,2026-08,16,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.94,0,Samsung Galaxy A26 5G,2026-08-30 16:56:09,2026-08-30,2026-08,16,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.64,0,Samsung Galaxy A26 5G,2026-08-30 16:59:25,2026-08-30,2026-08,16,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,7.95,0,Samsung Galaxy A26 5G,2026-08-30 16:59:58,2026-08-30,2026-08,16,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,7.99,0,Samsung Galaxy A26 5G,2026-08-30 16:59:59,2026-08-30,2026-08,16,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,10.31,0,Samsung Galaxy A26 5G,2026-08-30 17:06:10,2026-08-30,2026-08,17,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.87,0,Samsung Galaxy A26 5G,2026-08-30 17:06:28,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.42,0,Samsung Galaxy A26 5G,2026-08-30 17:07:59,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.0,0,Samsung Galaxy A26 5G,2026-08-30 17:08:12,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.78,0,Samsung Galaxy A26 5G,2026-08-30 17:08:22,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.11,0,Samsung Galaxy A26 5G,2026-08-30 17:08:24,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.14,0,Samsung Galaxy A26 5G,2026-08-30 17:08:42,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.55,0,Samsung Galaxy A26 5G,2026-08-30 17:08:44,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.88,0,Samsung Galaxy A26 5G,2026-08-30 17:08:45,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.36,0,Samsung Galaxy A26 5G,2026-08-30 17:10:30,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.34,0,Samsung Galaxy A26 5G,2026-08-30 17:10:32,2026-08-30,2026-08,17,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,7.98,0,Samsung Galaxy A26 5G,2026-08-30 17:10:35,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.39,0,Samsung Galaxy A26 5G,2026-08-30 17:19:45,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.8,0,Samsung Galaxy A26 5G,2026-08-30 17:53:31,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,5.51,0,Samsung Galaxy A26 5G,2026-08-30 17:53:38,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.75,0,Samsung Galaxy A26 5G,2026-08-30 17:56:07,2026-08-30,2026-08,17,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,6.43,0,Samsung Galaxy A26 5G,2026-08-30 17:57:36,2026-08-30,2026-08,17,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,3.32,0,Samsung Galaxy A26 5G,2026-08-30 18:44:44,2026-08-30,2026-08,18,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.29,0,Samsung Galaxy A26 5G,2026-08-30 18:47:37,2026-08-30,2026-08,18,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.11,0,Samsung Galaxy A26 5G,2026-08-30 18:47:42,2026-08-30,2026-08,18,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.48,0,Samsung Galaxy A26 5G,2026-08-30 18:49:34,2026-08-30,2026-08,18,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,6.16,0,Samsung Galaxy A26 5G,2026-08-30 19:05:50,2026-08-30,2026-08,19,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.51,0,Samsung Galaxy A26 5G,2026-08-30 19:08:05,2026-08-30,2026-08,19,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,4000.0,,0,Samsung Galaxy A26 5G,2026-08-30 20:15:06,2026-08-30,2026-08,20,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,4000.0,,0,Samsung Galaxy A26 5G,2026-08-30 20:15:30,2026-08-30,2026-08,20,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2500.0,,0,Samsung Galaxy A26 5G,2026-08-30 20:47:51,2026-08-30,2026-08,20,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-08-30 21:30:43,2026-08-30,2026-08,21,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-08-30 21:35:04,2026-08-30,2026-08,21,Sunday
+Kalina,3096,4128,Pionowe,,,Przedni (Selfie),640.0,,0,Samsung Galaxy A26 5G,2026-08-30 21:36:19,2026-08-30,2026-08,21,Sunday
+Kalina,3096,4128,Pionowe,,,Przedni (Selfie),1000.0,,0,Samsung Galaxy A26 5G,2026-08-30 21:36:22,2026-08-30,2026-08,21,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,6.59,0,Samsung Galaxy A26 5G,2026-08-31 10:34:17,2026-08-31,2026-08,10,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,6.75,0,Samsung Galaxy A26 5G,2026-08-31 10:34:19,2026-08-31,2026-08,10,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,6.73,0,Samsung Galaxy A26 5G,2026-08-31 10:34:20,2026-08-31,2026-08,10,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,6.43,0,Samsung Galaxy A26 5G,2026-08-31 10:37:24,2026-08-31,2026-08,10,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,6.38,0,Samsung Galaxy A26 5G,2026-08-31 10:37:25,2026-08-31,2026-08,10,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,6.43,0,Samsung Galaxy A26 5G,2026-08-31 10:37:25,2026-08-31,2026-08,10,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.51,0,Samsung Galaxy A26 5G,2026-08-31 11:01:32,2026-08-31,2026-08,11,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.4,0,Samsung Galaxy A26 5G,2026-08-31 11:01:33,2026-08-31,2026-08,11,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.12,0,Samsung Galaxy A26 5G,2026-08-31 11:01:34,2026-08-31,2026-08,11,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.4,0,Samsung Galaxy A26 5G,2026-08-31 11:01:37,2026-08-31,2026-08,11,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.41,0,Samsung Galaxy A26 5G,2026-08-31 11:01:37,2026-08-31,2026-08,11,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.55,0,Samsung Galaxy A26 5G,2026-08-31 11:02:52,2026-08-31,2026-08,11,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.38,0,Samsung Galaxy A26 5G,2026-08-31 11:02:55,2026-08-31,2026-08,11,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.42,0,Samsung Galaxy A26 5G,2026-08-31 11:02:56,2026-08-31,2026-08,11,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.31,0,Samsung Galaxy A26 5G,2026-08-31 11:13:34,2026-08-31,2026-08,11,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.08,0,Samsung Galaxy A26 5G,2026-08-31 11:13:38,2026-08-31,2026-08,11,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.19,0,Samsung Galaxy A26 5G,2026-08-31 11:13:40,2026-08-31,2026-08,11,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.16,0,Samsung Galaxy A26 5G,2026-08-31 12:15:26,2026-08-31,2026-08,12,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.14,0,Samsung Galaxy A26 5G,2026-08-31 12:15:27,2026-08-31,2026-08,12,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.12,0,Samsung Galaxy A26 5G,2026-08-31 12:59:46,2026-08-31,2026-08,12,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.45,0,Samsung Galaxy A26 5G,2026-08-31 13:02:54,2026-08-31,2026-08,13,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.47,0,Samsung Galaxy A26 5G,2026-08-31 13:02:55,2026-08-31,2026-08,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,4.96,0,Samsung Galaxy A26 5G,2026-08-31 13:05:05,2026-08-31,2026-08,13,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.58,0,Samsung Galaxy A26 5G,2026-08-31 13:08:37,2026-08-31,2026-08,13,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.55,0,Samsung Galaxy A26 5G,2026-08-31 13:08:39,2026-08-31,2026-08,13,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.89,0,Samsung Galaxy A26 5G,2026-08-31 13:13:53,2026-08-31,2026-08,13,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.95,0,Samsung Galaxy A26 5G,2026-08-31 13:13:55,2026-08-31,2026-08,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.48,0,Samsung Galaxy A26 5G,2026-08-31 13:17:14,2026-08-31,2026-08,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.72,0,Samsung Galaxy A26 5G,2026-08-31 13:22:58,2026-08-31,2026-08,13,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.12,0,Samsung Galaxy A26 5G,2026-08-31 13:28:04,2026-08-31,2026-08,13,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.47,0,Samsung Galaxy A26 5G,2026-08-31 13:28:44,2026-08-31,2026-08,13,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.5,0,Samsung Galaxy A26 5G,2026-08-31 13:28:46,2026-08-31,2026-08,13,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.72,0,Samsung Galaxy A26 5G,2026-08-31 13:28:59,2026-08-31,2026-08,13,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.75,0,Samsung Galaxy A26 5G,2026-08-31 13:29:00,2026-08-31,2026-08,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.86,0,Samsung Galaxy A26 5G,2026-08-31 13:31:15,2026-08-31,2026-08,13,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,9.3,0,Samsung Galaxy A26 5G,2026-08-31 13:34:15,2026-08-31,2026-08,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.53,0,Samsung Galaxy A26 5G,2026-08-31 13:35:41,2026-08-31,2026-08,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.52,0,Samsung Galaxy A26 5G,2026-08-31 13:35:42,2026-08-31,2026-08,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.03,0,Samsung Galaxy A26 5G,2026-08-31 13:43:12,2026-08-31,2026-08,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.37,0,Samsung Galaxy A26 5G,2026-08-31 13:43:15,2026-08-31,2026-08,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.01,0,Samsung Galaxy A26 5G,2026-08-31 13:43:18,2026-08-31,2026-08,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.94,0,Samsung Galaxy A26 5G,2026-08-31 13:43:19,2026-08-31,2026-08,13,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.94,0,Samsung Galaxy A26 5G,2026-08-31 13:43:21,2026-08-31,2026-08,13,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,160.0,2.81,0,Samsung Galaxy A26 5G,2026-08-31 14:08:00,2026-08-31,2026-08,14,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,160.0,2.75,0,Samsung Galaxy A26 5G,2026-08-31 14:08:02,2026-08-31,2026-08,14,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,4.24,0,Samsung Galaxy A26 5G,2026-08-31 14:16:26,2026-08-31,2026-08,14,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.41,0,Samsung Galaxy A26 5G,2026-08-31 14:23:51,2026-08-31,2026-08,14,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.41,0,Samsung Galaxy A26 5G,2026-08-31 14:23:54,2026-08-31,2026-08,14,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.14,0,Samsung Galaxy A26 5G,2026-08-31 14:23:58,2026-08-31,2026-08,14,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.58,0,Samsung Galaxy A26 5G,2026-08-31 14:32:54,2026-08-31,2026-08,14,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.48,0,Samsung Galaxy A26 5G,2026-08-31 15:12:01,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.98,0,Samsung Galaxy A26 5G,2026-08-31 15:12:07,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.19,0,Samsung Galaxy A26 5G,2026-08-31 15:12:11,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.7,0,Samsung Galaxy A26 5G,2026-08-31 15:17:05,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.17,0,Samsung Galaxy A26 5G,2026-08-31 15:17:07,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.17,0,Samsung Galaxy A26 5G,2026-08-31 15:17:08,2026-08-31,2026-08,15,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.89,0,Samsung Galaxy A26 5G,2026-08-31 15:19:34,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.43,0,Samsung Galaxy A26 5G,2026-08-31 15:23:54,2026-08-31,2026-08,15,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.41,0,Samsung Galaxy A26 5G,2026-08-31 15:23:58,2026-08-31,2026-08,15,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.75,0,Samsung Galaxy A26 5G,2026-08-31 15:26:17,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,5.94,0,Samsung Galaxy A26 5G,2026-08-31 15:33:45,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.84,0,Samsung Galaxy A26 5G,2026-08-31 15:34:03,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.16,0,Samsung Galaxy A26 5G,2026-08-31 15:34:04,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.19,0,Samsung Galaxy A26 5G,2026-08-31 15:34:10,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.24,0,Samsung Galaxy A26 5G,2026-08-31 15:34:12,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.18,0,Samsung Galaxy A26 5G,2026-08-31 15:34:14,2026-08-31,2026-08,15,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,5.99,0,Samsung Galaxy A26 5G,2026-08-31 15:34:37,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.31,0,Samsung Galaxy A26 5G,2026-08-31 15:35:24,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.6,0,Samsung Galaxy A26 5G,2026-08-31 15:35:26,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.25,0,Samsung Galaxy A26 5G,2026-08-31 15:37:53,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.76,0,Samsung Galaxy A26 5G,2026-08-31 15:38:40,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.98,0,Samsung Galaxy A26 5G,2026-08-31 15:39:25,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,4.65,0,Samsung Galaxy A26 5G,2026-08-31 15:39:31,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.46,0,Samsung Galaxy A26 5G,2026-08-31 15:39:54,2026-08-31,2026-08,15,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.18,0,Samsung Galaxy A26 5G,2026-08-31 15:40:00,2026-08-31,2026-08,15,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.04,0,Samsung Galaxy A26 5G,2026-08-31 15:40:54,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,50.0,3.55,0,Samsung Galaxy A26 5G,2026-08-31 15:42:04,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.05,0,Samsung Galaxy A26 5G,2026-08-31 15:43:01,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.05,0,Samsung Galaxy A26 5G,2026-08-31 15:43:03,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,8.05,0,Samsung Galaxy A26 5G,2026-08-31 15:43:05,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.5,0,Samsung Galaxy A26 5G,2026-08-31 15:43:42,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.63,0,Samsung Galaxy A26 5G,2026-08-31 15:43:44,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.13,0,Samsung Galaxy A26 5G,2026-08-31 15:43:46,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,5.8,0,Samsung Galaxy A26 5G,2026-08-31 15:43:47,2026-08-31,2026-08,15,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,5.82,0,Samsung Galaxy A26 5G,2026-08-31 15:43:50,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.9,0,Samsung Galaxy A26 5G,2026-08-31 15:44:53,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.91,0,Samsung Galaxy A26 5G,2026-08-31 15:44:57,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.9,0,Samsung Galaxy A26 5G,2026-08-31 15:44:58,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.8,0,Samsung Galaxy A26 5G,2026-08-31 15:45:53,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.58,0,Samsung Galaxy A26 5G,2026-08-31 15:55:47,2026-08-31,2026-08,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.85,0,Samsung Galaxy A26 5G,2026-08-31 15:55:48,2026-08-31,2026-08,15,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,6.83,0,Samsung Galaxy A26 5G,2026-08-31 15:55:51,2026-08-31,2026-08,15,Monday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.87,0,Samsung Galaxy A26 5G,2026-08-31 15:55:54,2026-08-31,2026-08,15,Monday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.83,0,Samsung Galaxy A26 5G,2026-08-31 15:55:55,2026-08-31,2026-08,15,Monday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.8,0,Samsung Galaxy A26 5G,2026-08-31 15:55:55,2026-08-31,2026-08,15,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.3,0,Samsung Galaxy A26 5G,2026-08-31 16:02:49,2026-08-31,2026-08,16,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.01,0,Samsung Galaxy A26 5G,2026-08-31 16:02:52,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.2,0,Samsung Galaxy A26 5G,2026-08-31 16:03:53,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.95,0,Samsung Galaxy A26 5G,2026-08-31 16:04:06,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.29,0,Samsung Galaxy A26 5G,2026-08-31 16:19:19,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.82,0,Samsung Galaxy A26 5G,2026-08-31 16:19:24,2026-08-31,2026-08,16,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.54,0,Samsung Galaxy A26 5G,2026-08-31 16:19:31,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.2,0,Samsung Galaxy A26 5G,2026-08-31 16:19:55,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.2,0,Samsung Galaxy A26 5G,2026-08-31 16:19:56,2026-08-31,2026-08,16,Monday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,7.66,0,Samsung Galaxy A26 5G,2026-08-31 16:19:59,2026-08-31,2026-08,16,Monday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,7.65,0,Samsung Galaxy A26 5G,2026-08-31 16:19:59,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.98,0,Samsung Galaxy A26 5G,2026-08-31 16:20:06,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.95,0,Samsung Galaxy A26 5G,2026-08-31 16:20:07,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.95,0,Samsung Galaxy A26 5G,2026-08-31 16:20:08,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.3,0,Samsung Galaxy A26 5G,2026-08-31 16:20:17,2026-08-31,2026-08,16,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.26,0,Samsung Galaxy A26 5G,2026-08-31 16:20:21,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.82,0,Samsung Galaxy A26 5G,2026-08-31 16:20:29,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.94,0,Samsung Galaxy A26 5G,2026-08-31 16:20:32,2026-08-31,2026-08,16,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.47,0,Samsung Galaxy A26 5G,2026-08-31 16:21:44,2026-08-31,2026-08,16,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.05,0,Samsung Galaxy A26 5G,2026-08-31 16:21:49,2026-08-31,2026-08,16,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,6.54,0,Samsung Galaxy A26 5G,2026-08-31 16:25:10,2026-08-31,2026-08,16,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,40.0,4.94,0,Samsung Galaxy A26 5G,2026-08-31 17:33:12,2026-08-31,2026-08,17,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,50.0,4.83,0,Samsung Galaxy A26 5G,2026-08-31 17:33:14,2026-08-31,2026-08,17,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,40.0,5.16,0,Samsung Galaxy A26 5G,2026-08-31 17:34:15,2026-08-31,2026-08,17,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,40.0,5.16,0,Samsung Galaxy A26 5G,2026-08-31 17:34:16,2026-08-31,2026-08,17,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,160.0,2.95,0,Samsung Galaxy A26 5G,2026-08-31 17:34:23,2026-08-31,2026-08,17,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,3.51,0,Samsung Galaxy A26 5G,2026-08-31 17:34:32,2026-08-31,2026-08,17,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,125.0,3.18,0,Samsung Galaxy A26 5G,2026-08-31 17:34:37,2026-08-31,2026-08,17,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,64.0,4.39,0,Samsung Galaxy A26 5G,2026-08-31 17:35:37,2026-08-31,2026-08,17,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,50.0,4.6,0,Samsung Galaxy A26 5G,2026-08-31 17:37:46,2026-08-31,2026-08,17,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,50.0,4.55,0,Samsung Galaxy A26 5G,2026-08-31 17:37:47,2026-08-31,2026-08,17,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,200.0,2.65,0,Samsung Galaxy A26 5G,2026-08-31 18:01:01,2026-08-31,2026-08,18,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,5.78,0,Samsung Galaxy A26 5G,2026-09-01 10:57:36,2026-09-01,2026-09,10,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.42,0,Samsung Galaxy A26 5G,2026-09-01 11:48:24,2026-09-01,2026-09,11,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.06,0,Samsung Galaxy A26 5G,2026-09-01 11:53:29,2026-09-01,2026-09,11,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,8.4,0,Samsung Galaxy A26 5G,2026-09-01 11:53:36,2026-09-01,2026-09,11,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,80.0,4.03,0,Samsung Galaxy A26 5G,2026-09-01 11:55:47,2026-09-01,2026-09,11,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.71,0,Samsung Galaxy A26 5G,2026-09-01 11:58:17,2026-09-01,2026-09,11,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.73,0,Samsung Galaxy A26 5G,2026-09-01 12:15:15,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.87,0,Samsung Galaxy A26 5G,2026-09-01 12:16:33,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.15,0,Samsung Galaxy A26 5G,2026-09-01 12:16:54,2026-09-01,2026-09,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.31,0,Samsung Galaxy A26 5G,2026-09-01 12:16:59,2026-09-01,2026-09,12,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,7.45,0,Samsung Galaxy A26 5G,2026-09-01 12:18:03,2026-09-01,2026-09,12,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,7.43,0,Samsung Galaxy A26 5G,2026-09-01 12:18:05,2026-09-01,2026-09,12,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,8.16,0,Samsung Galaxy A26 5G,2026-09-01 12:20:29,2026-09-01,2026-09,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.26,0,Samsung Galaxy A26 5G,2026-09-01 12:20:33,2026-09-01,2026-09,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.2,0,Samsung Galaxy A26 5G,2026-09-01 12:20:34,2026-09-01,2026-09,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.03,0,Samsung Galaxy A26 5G,2026-09-01 12:20:35,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.37,0,Samsung Galaxy A26 5G,2026-09-01 12:25:36,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.8,0,Samsung Galaxy A26 5G,2026-09-01 12:25:45,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.71,0,Samsung Galaxy A26 5G,2026-09-01 12:25:46,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.35,0,Samsung Galaxy A26 5G,2026-09-01 12:25:48,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.3,0,Samsung Galaxy A26 5G,2026-09-01 12:25:49,2026-09-01,2026-09,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.24,0,Samsung Galaxy A26 5G,2026-09-01 12:32:14,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.64,0,Samsung Galaxy A26 5G,2026-09-01 12:36:29,2026-09-01,2026-09,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,9.4,0,Samsung Galaxy A26 5G,2026-09-01 12:36:42,2026-09-01,2026-09,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.6,0,Samsung Galaxy A26 5G,2026-09-01 12:36:43,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.05,0,Samsung Galaxy A26 5G,2026-09-01 12:36:49,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,9.01,0,Samsung Galaxy A26 5G,2026-09-01 12:36:49,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.03,0,Samsung Galaxy A26 5G,2026-09-01 12:36:50,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.67,0,Samsung Galaxy A26 5G,2026-09-01 12:37:06,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.68,0,Samsung Galaxy A26 5G,2026-09-01 12:37:07,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.72,0,Samsung Galaxy A26 5G,2026-09-01 12:37:08,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.75,0,Samsung Galaxy A26 5G,2026-09-01 12:37:19,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.74,0,Samsung Galaxy A26 5G,2026-09-01 12:37:36,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.99,0,Samsung Galaxy A26 5G,2026-09-01 12:38:14,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,9.0,0,Samsung Galaxy A26 5G,2026-09-01 12:38:15,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.98,0,Samsung Galaxy A26 5G,2026-09-01 12:48:04,2026-09-01,2026-09,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.73,0,Samsung Galaxy A26 5G,2026-09-01 12:48:08,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.89,0,Samsung Galaxy A26 5G,2026-09-01 12:54:51,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.63,0,Samsung Galaxy A26 5G,2026-09-01 12:56:46,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,9.3,0,Samsung Galaxy A26 5G,2026-09-01 12:56:58,2026-09-01,2026-09,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.87,0,Samsung Galaxy A26 5G,2026-09-01 12:58:45,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.37,0,Samsung Galaxy A26 5G,2026-09-01 12:59:13,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.26,0,Samsung Galaxy A26 5G,2026-09-01 12:59:14,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.33,0,Samsung Galaxy A26 5G,2026-09-01 12:59:15,2026-09-01,2026-09,12,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.33,0,Samsung Galaxy A26 5G,2026-09-01 13:06:55,2026-09-01,2026-09,13,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.17,0,Samsung Galaxy A26 5G,2026-09-01 13:20:52,2026-09-01,2026-09,13,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.12,0,Samsung Galaxy A26 5G,2026-09-01 13:20:53,2026-09-01,2026-09,13,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.04,0,Samsung Galaxy A26 5G,2026-09-01 13:31:20,2026-09-01,2026-09,13,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,7.97,0,Samsung Galaxy A26 5G,2026-09-01 13:31:21,2026-09-01,2026-09,13,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.85,0,Samsung Galaxy A26 5G,2026-09-01 13:49:07,2026-09-01,2026-09,13,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.39,0,Samsung Galaxy A26 5G,2026-09-01 13:52:46,2026-09-01,2026-09,13,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.37,0,Samsung Galaxy A26 5G,2026-09-01 13:52:48,2026-09-01,2026-09,13,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,3.89,0,Samsung Galaxy A26 5G,2026-09-01 14:41:26,2026-09-01,2026-09,14,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.28,0,Samsung Galaxy A26 5G,2026-09-01 15:28:48,2026-09-01,2026-09,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.39,0,Samsung Galaxy A26 5G,2026-09-01 15:28:50,2026-09-01,2026-09,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,4.71,0,Samsung Galaxy A26 5G,2026-09-01 15:28:53,2026-09-01,2026-09,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,50.0,3.74,0,Samsung Galaxy A26 5G,2026-09-01 15:28:56,2026-09-01,2026-09,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,32.0,4.1,0,Samsung Galaxy A26 5G,2026-09-01 15:29:50,2026-09-01,2026-09,15,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.88,0,Samsung Galaxy A26 5G,2026-09-01 15:35:53,2026-09-01,2026-09,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,5.05,0,Samsung Galaxy A26 5G,2026-09-01 15:49:33,2026-09-01,2026-09,15,Tuesday
+Kalina,2448,3264,Pionowe,,,Tylny,40.0,6.64,0,Samsung Galaxy A26 5G,2026-09-01 16:00:05,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.39,0,Samsung Galaxy A26 5G,2026-09-01 16:00:31,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.43,0,Samsung Galaxy A26 5G,2026-09-01 16:00:32,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.33,0,Samsung Galaxy A26 5G,2026-09-01 16:00:34,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.33,0,Samsung Galaxy A26 5G,2026-09-01 16:00:36,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.34,0,Samsung Galaxy A26 5G,2026-09-01 16:00:37,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.36,0,Samsung Galaxy A26 5G,2026-09-01 16:00:38,2026-09-01,2026-09,16,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.28,0,Samsung Galaxy A26 5G,2026-09-01 16:01:33,2026-09-01,2026-09,16,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.26,0,Samsung Galaxy A26 5G,2026-09-01 16:01:35,2026-09-01,2026-09,16,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.76,0,Samsung Galaxy A26 5G,2026-09-01 16:02:38,2026-09-01,2026-09,16,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.56,0,Samsung Galaxy A26 5G,2026-09-01 16:04:53,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.87,0,Samsung Galaxy A26 5G,2026-09-01 16:06:44,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.64,0,Samsung Galaxy A26 5G,2026-09-01 16:11:07,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.67,0,Samsung Galaxy A26 5G,2026-09-01 16:11:09,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.16,0,Samsung Galaxy A26 5G,2026-09-01 16:21:07,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.95,0,Samsung Galaxy A26 5G,2026-09-01 16:21:10,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.95,0,Samsung Galaxy A26 5G,2026-09-01 16:21:12,2026-09-01,2026-09,16,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,7.82,0,Samsung Galaxy A26 5G,2026-09-01 16:28:33,2026-09-01,2026-09,16,Tuesday
+Kalina,2448,3264,Pionowe,,,Tylny,40.0,7.76,0,Samsung Galaxy A26 5G,2026-09-01 16:28:39,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.51,0,Samsung Galaxy A26 5G,2026-09-01 16:28:48,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.78,0,Samsung Galaxy A26 5G,2026-09-01 16:32:23,2026-09-01,2026-09,16,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.24,0,Samsung Galaxy A26 5G,2026-09-01 16:32:52,2026-09-01,2026-09,16,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,6.89,0,Samsung Galaxy A26 5G,2026-09-01 16:32:55,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,50.0,4.45,0,Samsung Galaxy A26 5G,2026-09-01 16:34:09,2026-09-01,2026-09,16,Tuesday
+Kalina,1200,1600,Pionowe,,,Przedni (Selfie),64.0,4.37,1,Samsung Galaxy A26 5G,2026-09-01 16:34:18,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,9.02,0,Samsung Galaxy A26 5G,2026-09-01 16:43:37,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.88,0,Samsung Galaxy A26 5G,2026-09-01 16:48:13,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.77,0,Samsung Galaxy A26 5G,2026-09-01 16:48:21,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.95,0,Samsung Galaxy A26 5G,2026-09-01 16:49:01,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.4,0,Samsung Galaxy A26 5G,2026-09-01 16:50:24,2026-09-01,2026-09,16,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,5.64,0,Samsung Galaxy A26 5G,2026-09-01 16:51:37,2026-09-01,2026-09,16,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,5.91,0,Samsung Galaxy A26 5G,2026-09-01 16:51:42,2026-09-01,2026-09,16,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.23,0,Samsung Galaxy A26 5G,2026-09-01 16:52:47,2026-09-01,2026-09,16,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.05,0,Samsung Galaxy A26 5G,2026-09-01 16:54:02,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.27,0,Samsung Galaxy A26 5G,2026-09-01 16:57:16,2026-09-01,2026-09,16,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.26,0,Samsung Galaxy A26 5G,2026-09-01 16:59:21,2026-09-01,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.89,0,Samsung Galaxy A26 5G,2026-09-01 17:00:52,2026-09-01,2026-09,17,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,8.66,0,Samsung Galaxy A26 5G,2026-09-01 17:09:59,2026-09-01,2026-09,17,Tuesday
+Kalina,2448,3264,Pionowe,,,Tylny,40.0,8.46,0,Samsung Galaxy A26 5G,2026-09-01 17:10:01,2026-09-01,2026-09,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.61,0,Samsung Galaxy A26 5G,2026-09-01 17:10:09,2026-09-01,2026-09,17,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,125.0,1.27,0,Samsung Galaxy A26 5G,2026-09-01 17:12:50,2026-09-01,2026-09,17,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,125.0,1.25,0,Samsung Galaxy A26 5G,2026-09-01 17:12:53,2026-09-01,2026-09,17,Tuesday
+Kalina,2448,3264,Pionowe,,,Tylny,200.0,0.53,0,Samsung Galaxy A26 5G,2026-09-01 17:13:31,2026-09-01,2026-09,17,Tuesday
+Kalina,2448,3264,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-09-01 17:14:40,2026-09-01,2026-09,17,Tuesday
+Kalina,2448,3264,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-09-01 17:14:46,2026-09-01,2026-09,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.4,0,Samsung Galaxy A26 5G,2026-09-01 17:27:00,2026-09-01,2026-09,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,7.87,0,Samsung Galaxy A26 5G,2026-09-01 17:28:36,2026-09-01,2026-09,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,4.76,0,Samsung Galaxy A26 5G,2026-09-01 17:30:42,2026-09-01,2026-09,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,3.56,0,Samsung Galaxy A26 5G,2026-09-01 17:47:51,2026-09-01,2026-09,17,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.42,0,Samsung Galaxy A26 5G,2026-09-01 17:50:36,2026-09-01,2026-09,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.88,0,Samsung Galaxy A26 5G,2026-09-01 17:54:18,2026-09-01,2026-09,17,Tuesday
+Kalina,4080,3060,Poziome,,,Tylny,20.0,7.0,0,Samsung Galaxy A26 5G,2026-09-01 17:54:21,2026-09-01,2026-09,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,50.0,4.42,0,Samsung Galaxy A26 5G,2026-09-01 17:57:32,2026-09-01,2026-09,17,Tuesday
+Kalina,2448,3264,Pionowe,,,Tylny,40.0,6.98,0,Samsung Galaxy A26 5G,2026-09-01 18:07:46,2026-09-01,2026-09,18,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.98,0,Samsung Galaxy A26 5G,2026-09-01 18:07:57,2026-09-01,2026-09,18,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.18,0,Samsung Galaxy A26 5G,2026-09-01 18:08:05,2026-09-01,2026-09,18,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,7.11,0,Samsung Galaxy A26 5G,2026-09-01 18:08:12,2026-09-01,2026-09,18,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,6.72,0,Samsung Galaxy A26 5G,2026-09-01 18:09:08,2026-09-01,2026-09,18,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,40.0,4.18,0,Samsung Galaxy A26 5G,2026-09-02 06:38:09,2026-09-02,2026-09,6,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,100.0,3.78,0,Samsung Galaxy A26 5G,2026-09-02 06:41:19,2026-09-02,2026-09,6,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,50.0,3.77,0,Samsung Galaxy A26 5G,2026-09-02 06:41:20,2026-09-02,2026-09,6,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,100.0,3.68,0,Samsung Galaxy A26 5G,2026-09-02 06:41:22,2026-09-02,2026-09,6,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,9.76,0,Samsung Galaxy A26 5G,2026-09-02 12:35:17,2026-09-02,2026-09,12,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,8.93,0,Samsung Galaxy A26 5G,2026-09-02 12:35:19,2026-09-02,2026-09,12,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.17,0,Samsung Galaxy A26 5G,2026-09-02 14:48:37,2026-09-02,2026-09,14,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.11,0,Samsung Galaxy A26 5G,2026-09-02 14:49:17,2026-09-02,2026-09,14,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.39,0,Samsung Galaxy A26 5G,2026-09-02 15:27:20,2026-09-02,2026-09,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.36,0,Samsung Galaxy A26 5G,2026-09-02 15:31:31,2026-09-02,2026-09,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.36,0,Samsung Galaxy A26 5G,2026-09-02 15:31:33,2026-09-02,2026-09,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,3200.0,0.0,0,Samsung Galaxy A26 5G,2026-09-02 20:28:07,2026-09-02,2026-09,20,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.87,0,Samsung Galaxy A26 5G,2026-09-03 17:26:02,2026-09-03,2026-09,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.9,0,Samsung Galaxy A26 5G,2026-09-03 17:26:05,2026-09-03,2026-09,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,64.0,3.8,0,Samsung Galaxy A26 5G,2026-09-03 17:27:04,2026-09-03,2026-09,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,64.0,3.61,0,Samsung Galaxy A26 5G,2026-09-03 17:27:05,2026-09-03,2026-09,17,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.05,0,Samsung Galaxy A26 5G,2026-09-03 17:43:16,2026-09-03,2026-09,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.75,0,Samsung Galaxy A26 5G,2026-09-03 17:43:17,2026-09-03,2026-09,17,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.35,0,Samsung Galaxy A26 5G,2026-09-03 17:56:28,2026-09-03,2026-09,17,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,64.0,3.89,0,Samsung Galaxy A26 5G,2026-09-03 18:32:08,2026-09-03,2026-09,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,1.6,0,Samsung Galaxy A26 5G,2026-09-03 18:32:13,2026-09-03,2026-09,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,2.37,0,Samsung Galaxy A26 5G,2026-09-03 18:32:20,2026-09-03,2026-09,18,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,400.0,1.78,0,Samsung Galaxy A26 5G,2026-09-03 18:33:22,2026-09-03,2026-09,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,2.17,0,Samsung Galaxy A26 5G,2026-09-03 18:33:35,2026-09-03,2026-09,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,1.67,0,Samsung Galaxy A26 5G,2026-09-03 18:33:38,2026-09-03,2026-09,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.12,0,Samsung Galaxy A26 5G,2026-09-03 18:34:17,2026-09-03,2026-09,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.69,0,Samsung Galaxy A26 5G,2026-09-03 18:34:18,2026-09-03,2026-09,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-09-03 18:34:20,2026-09-03,2026-09,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-09-03 18:34:21,2026-09-03,2026-09,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,0.05,0,Samsung Galaxy A26 5G,2026-09-03 18:34:23,2026-09-03,2026-09,18,Thursday
+Kalina,2448,3264,Pionowe,,,Tylny,250.0,0.14,0,Samsung Galaxy A26 5G,2026-09-03 18:34:32,2026-09-03,2026-09,18,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-09-04 15:23:35,2026-09-04,2026-09,15,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.28,0,Samsung Galaxy A26 5G,2026-09-08 18:50:25,2026-09-08,2026-09,18,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,640.0,0.16,0,Samsung Galaxy A26 5G,2026-09-10 17:13:44,2026-09-10,2026-09,17,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,80.0,3.1,0,Samsung Galaxy A26 5G,2026-09-14 19:13:12,2026-09-14,2026-09,19,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,5.1,0,Samsung Galaxy A26 5G,2026-09-15 07:36:44,2026-09-15,2026-09,7,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,5.7,0,Samsung Galaxy A26 5G,2026-09-15 12:58:04,2026-09-15,2026-09,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,0.48,0,Samsung Galaxy A26 5G,2026-09-15 16:54:43,2026-09-15,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,0.48,0,Samsung Galaxy A26 5G,2026-09-15 16:54:47,2026-09-15,2026-09,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,32.0,5.17,0,Samsung Galaxy A26 5G,2026-09-15 17:02:18,2026-09-15,2026-09,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,40.0,5.04,0,Samsung Galaxy A26 5G,2026-09-15 17:02:20,2026-09-15,2026-09,17,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.95,0,Samsung Galaxy A26 5G,2026-09-17 13:32:02,2026-09-17,2026-09,13,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-09-21 21:28:53,2026-09-21,2026-09,21,Monday
+Kalina,3096,4128,Pionowe,,,Przedni (Selfie),640.0,,0,Samsung Galaxy A26 5G,2026-09-22 10:30:32,2026-09-22,2026-09,10,Tuesday
+Kalina,2448,3264,Pionowe,,,Tylny,50.0,4.19,0,Samsung Galaxy A26 5G,2026-09-22 17:55:44,2026-09-22,2026-09,17,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,5.81,0,Samsung Galaxy A26 5G,2026-09-22 19:01:58,2026-09-22,2026-09,19,Tuesday
+Kalina,2448,3264,Pionowe,,,Tylny,2500.0,,0,Samsung Galaxy A26 5G,2026-09-22 19:10:53,2026-09-22,2026-09,19,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-09-22 20:35:12,2026-09-22,2026-09,20,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-09-22 20:42:24,2026-09-22,2026-09,20,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,40.0,8.16,0,Samsung Galaxy A26 5G,2026-09-23 10:28:54,2026-09-23,2026-09,10,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,8.98,0,Samsung Galaxy A26 5G,2026-09-23 12:31:27,2026-09-23,2026-09,12,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,2.0,0,Samsung Galaxy A26 5G,2026-09-23 14:15:32,2026-09-23,2026-09,14,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,5.04,0,Samsung Galaxy A26 5G,2026-09-23 17:12:57,2026-09-23,2026-09,17,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,1.44,0,Samsung Galaxy A26 5G,2026-09-23 17:34:03,2026-09-23,2026-09,17,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,125.0,2.27,0,Samsung Galaxy A26 5G,2026-09-23 19:08:20,2026-09-23,2026-09,19,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.95,0,Samsung Galaxy A26 5G,2026-09-24 14:19:29,2026-09-24,2026-09,14,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.83,0,Samsung Galaxy A26 5G,2026-09-25 11:19:10,2026-09-25,2026-09,11,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-09-25 18:20:05,2026-09-25,2026-09,18,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-09-27 20:13:03,2026-09-27,2026-09,20,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,200.0,2.77,0,Samsung Galaxy A26 5G,2026-09-28 16:33:27,2026-09-28,2026-09,16,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-09-28 18:37:40,2026-09-28,2026-09,18,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,400.0,1.07,0,Samsung Galaxy A26 5G,2026-09-28 23:18:18,2026-09-28,2026-09,23,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,3.93,0,Samsung Galaxy A26 5G,2026-09-30 16:55:30,2026-09-30,2026-09,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-10-03 23:01:08,2026-10-03,2026-10,23,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.58,0,Samsung Galaxy A26 5G,2026-10-04 12:07:40,2026-10-04,2026-10,12,Sunday
+Kalina,3264,2448,Poziome,,,Tylny,2000.0,,0,Samsung Galaxy A26 5G,2026-10-05 09:48:16,2026-10-05,2026-10,9,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,200.0,2.66,0,Samsung Galaxy A26 5G,2026-10-05 11:30:46,2026-10-05,2026-10,11,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-10-05 11:56:34,2026-10-05,2026-10,11,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-10-05 11:59:23,2026-10-05,2026-10,11,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,160.0,3.1,0,Samsung Galaxy A26 5G,2026-10-05 14:24:49,2026-10-05,2026-10,14,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,160.0,3.1,0,Samsung Galaxy A26 5G,2026-10-05 14:24:54,2026-10-05,2026-10,14,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,400.0,0.7,0,Samsung Galaxy A26 5G,2026-10-05 17:36:27,2026-10-05,2026-10,17,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,100.0,3.51,0,Samsung Galaxy A26 5G,2026-10-05 18:11:43,2026-10-05,2026-10,18,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,200.0,2.69,0,Samsung Galaxy A26 5G,2026-10-07 16:49:21,2026-10-07,2026-10,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,160.0,2.89,0,Samsung Galaxy A26 5G,2026-10-07 16:51:20,2026-10-07,2026-10,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,0.14,0,Samsung Galaxy A26 5G,2026-10-09 18:01:31,2026-10-09,2026-10,18,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.76,0,Samsung Galaxy A26 5G,2026-10-09 19:09:42,2026-10-09,2026-10,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.56,0,Samsung Galaxy A26 5G,2026-10-09 19:09:45,2026-10-09,2026-10,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-10-09 22:39:33,2026-10-09,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.58,0,Samsung Galaxy A26 5G,2026-10-13 07:53:05,2026-10-13,2026-10,7,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.64,0,Samsung Galaxy A26 5G,2026-10-13 07:53:12,2026-10-13,2026-10,7,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.65,0,Samsung Galaxy A26 5G,2026-10-13 07:53:15,2026-10-13,2026-10,7,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,320.0,0.95,0,Samsung Galaxy A26 5G,2026-10-13 08:29:03,2026-10-13,2026-10,8,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,1.47,0,Samsung Galaxy A26 5G,2026-10-13 09:59:44,2026-10-13,2026-10,9,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,8.37,0,Samsung Galaxy A26 5G,2026-10-13 11:44:13,2026-10-13,2026-10,11,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-10-13 18:13:37,2026-10-13,2026-10,18,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.26,0,Samsung Galaxy A26 5G,2026-10-15 18:45:58,2026-10-15,2026-10,18,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,400.0,,0,Samsung Galaxy A26 5G,2026-10-16 20:54:24,2026-10-16,2026-10,20,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,2000.0,,0,Samsung Galaxy A26 5G,2026-10-16 21:45:18,2026-10-16,2026-10,21,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-10-16 21:45:25,2026-10-16,2026-10,21,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-10-16 21:45:31,2026-10-16,2026-10,21,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,640.0,,0,Samsung Galaxy A26 5G,2026-10-16 21:50:41,2026-10-16,2026-10,21,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-10-16 21:50:42,2026-10-16,2026-10,21,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 22:03:56,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,,0,Samsung Galaxy A26 5G,2026-10-16 22:04:02,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,,0,Samsung Galaxy A26 5G,2026-10-16 22:04:06,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,,0,Samsung Galaxy A26 5G,2026-10-16 22:04:09,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 22:04:29,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 22:05:03,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 22:05:08,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 22:05:12,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 22:27:10,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 22:27:23,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 22:27:31,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 22:36:46,2026-10-16,2026-10,22,Friday
+Kalina,2448,3264,Pionowe,,,Tylny,800.0,,0,Samsung Galaxy A26 5G,2026-10-16 22:36:51,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 22:37:01,2026-10-16,2026-10,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,2000.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 23:01:41,2026-10-16,2026-10,23,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 23:02:14,2026-10-16,2026-10,23,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,4000.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 23:03:33,2026-10-16,2026-10,23,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1600.0,0.0,0,Samsung Galaxy A26 5G,2026-10-16 23:03:44,2026-10-16,2026-10,23,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1600.0,,0,Samsung Galaxy A26 5G,2026-10-16 23:03:47,2026-10-16,2026-10,23,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1600.0,,0,Samsung Galaxy A26 5G,2026-10-16 23:03:49,2026-10-16,2026-10,23,Friday
+Kalina,2448,3264,Pionowe,,,Tylny,640.0,,0,Samsung Galaxy A26 5G,2026-10-16 23:08:02,2026-10-16,2026-10,23,Friday
+Kalina,2448,3264,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-10-16 23:08:08,2026-10-16,2026-10,23,Friday
+Kalina,2448,3264,Pionowe,,,Tylny,640.0,,0,Samsung Galaxy A26 5G,2026-10-16 23:08:11,2026-10-16,2026-10,23,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-10-16 23:08:15,2026-10-16,2026-10,23,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-10-16 23:08:20,2026-10-16,2026-10,23,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.6,0,Samsung Galaxy A26 5G,2026-10-17 15:59:06,2026-10-17,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,1000.0,,0,Samsung Galaxy A26 5G,2026-10-17 18:12:50,2026-10-17,2026-10,18,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-10-19 01:49:51,2026-10-19,2026-10,1,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-10-19 01:50:12,2026-10-19,2026-10,1,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-10-19 01:50:28,2026-10-19,2026-10,1,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-10-19 01:50:36,2026-10-19,2026-10,1,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-10-19 01:50:41,2026-10-19,2026-10,1,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-10-19 01:50:47,2026-10-19,2026-10,1,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-10-19 01:50:57,2026-10-19,2026-10,1,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-10-19 01:51:02,2026-10-19,2026-10,1,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-10-19 01:51:12,2026-10-19,2026-10,1,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-10-19 01:51:18,2026-10-19,2026-10,1,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-10-19 01:51:25,2026-10-19,2026-10,1,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-10-19 01:51:29,2026-10-19,2026-10,1,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-10-19 18:28:20,2026-10-19,2026-10,18,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,2.08,0,Samsung Galaxy A26 5G,2026-10-20 16:28:01,2026-10-20,2026-10,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-10-21 16:18:22,2026-10-21,2026-10,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,400.0,1.14,0,Samsung Galaxy A26 5G,2026-10-22 13:00:14,2026-10-22,2026-10,13,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-10-22 16:37:15,2026-10-22,2026-10,16,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,3.74,0,Samsung Galaxy A26 5G,2026-10-22 16:40:29,2026-10-22,2026-10,16,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,3.73,0,Samsung Galaxy A26 5G,2026-10-22 16:40:33,2026-10-22,2026-10,16,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,3.73,0,Samsung Galaxy A26 5G,2026-10-22 16:40:35,2026-10-22,2026-10,16,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,400.0,0.7,0,Samsung Galaxy A26 5G,2026-10-22 16:40:42,2026-10-22,2026-10,16,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-10-22 17:27:46,2026-10-22,2026-10,17,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,25.0,6.0,0,Samsung Galaxy A26 5G,2026-10-23 10:41:13,2026-10-23,2026-10,10,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,200.0,2.79,0,Samsung Galaxy A26 5G,2026-10-25 16:18:44,2026-10-25,2026-10,16,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,200.0,2.78,0,Samsung Galaxy A26 5G,2026-10-25 16:18:45,2026-10-25,2026-10,16,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,0.72,0,Samsung Galaxy A26 5G,2026-10-25 20:00:00,2026-10-25,2026-10,20,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.25,0,Samsung Galaxy A26 5G,2026-10-25 20:00:07,2026-10-25,2026-10,20,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-10-25 20:00:07,2026-10-25,2026-10,20,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,0.7,0,Samsung Galaxy A26 5G,2026-10-25 20:00:09,2026-10-25,2026-10,20,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-10-25 20:03:10,2026-10-25,2026-10,20,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,7.02,0,Samsung Galaxy A26 5G,2026-10-26 14:32:57,2026-10-26,2026-10,14,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-10-26 15:24:01,2026-10-26,2026-10,15,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,320.0,0.21,0,Samsung Galaxy A26 5G,2026-10-27 09:19:15,2026-10-27,2026-10,9,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,80.0,3.85,0,Samsung Galaxy A26 5G,2026-10-27 11:22:37,2026-10-27,2026-10,11,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,125.0,3.43,0,Samsung Galaxy A26 5G,2026-10-27 13:23:37,2026-10-27,2026-10,13,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-10-27 16:32:33,2026-10-27,2026-10,16,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,0.0,1,Samsung Galaxy A26 5G,2026-10-27 18:36:44,2026-10-27,2026-10,18,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.0,1,Samsung Galaxy A26 5G,2026-10-27 18:37:03,2026-10-27,2026-10,18,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,6.68,1,Samsung Galaxy A26 5G,2026-10-28 12:26:35,2026-10-28,2026-10,12,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,0.0,1,Samsung Galaxy A26 5G,2026-10-28 14:45:36,2026-10-28,2026-10,14,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,0.0,1,Samsung Galaxy A26 5G,2026-10-28 14:45:53,2026-10-28,2026-10,14,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,0.0,1,Samsung Galaxy A26 5G,2026-10-28 14:46:13,2026-10-28,2026-10,14,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.22,1,Samsung Galaxy A26 5G,2026-10-28 18:14:42,2026-10-28,2026-10,18,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,2.12,0,Samsung Galaxy A26 5G,2026-10-28 18:14:48,2026-10-28,2026-10,18,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.35,0,Samsung Galaxy A26 5G,2026-10-28 20:05:17,2026-10-28,2026-10,20,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-10-29 15:23:37,2026-10-29,2026-10,15,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-10-29 15:23:38,2026-10-29,2026-10,15,Thursday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-10-29 15:23:42,2026-10-29,2026-10,15,Thursday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),1600.0,,0,Samsung Galaxy A26 5G,2026-10-30 21:08:35,2026-10-30,2026-10,21,Friday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),1600.0,,0,Samsung Galaxy A26 5G,2026-10-30 21:08:38,2026-10-30,2026-10,21,Friday
+Kalina,2448,3264,Pionowe,,,Tylny,1000.0,,0,Samsung Galaxy A26 5G,2026-10-30 21:08:56,2026-10-30,2026-10,21,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-10-30 21:09:03,2026-10-30,2026-10,21,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-10-30 21:09:05,2026-10-30,2026-10,21,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-10-30 21:09:07,2026-10-30,2026-10,21,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-10-30 21:09:12,2026-10-30,2026-10,21,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-10-30 21:09:18,2026-10-30,2026-10,21,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-10-31 13:34:47,2026-10-31,2026-10,13,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-10-31 13:35:23,2026-10-31,2026-10,13,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-10-31 13:35:25,2026-10-31,2026-10,13,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-10-31 13:36:19,2026-10-31,2026-10,13,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-10-31 13:43:14,2026-10-31,2026-10,13,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-10-31 13:53:10,2026-10-31,2026-10,13,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-10-31 13:54:09,2026-10-31,2026-10,13,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-10-31 14:10:19,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,3.36,0,Samsung Galaxy A26 5G,2026-10-31 14:29:03,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,3.37,0,Samsung Galaxy A26 5G,2026-10-31 14:29:05,2026-10-31,2026-10,14,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,20.0,6.9,0,Samsung Galaxy A26 5G,2026-10-31 14:31:41,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,6.43,0,Samsung Galaxy A26 5G,2026-10-31 14:31:48,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.27,0,Samsung Galaxy A26 5G,2026-10-31 14:31:50,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,25.0,6.33,0,Samsung Galaxy A26 5G,2026-10-31 14:31:52,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.64,0,Samsung Galaxy A26 5G,2026-10-31 14:42:57,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.56,0,Samsung Galaxy A26 5G,2026-10-31 14:43:00,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.46,0,Samsung Galaxy A26 5G,2026-10-31 14:43:06,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.4,0,Samsung Galaxy A26 5G,2026-10-31 14:43:08,2026-10-31,2026-10,14,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,25.0,4.68,0,Samsung Galaxy A26 5G,2026-10-31 14:43:37,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,20.0,5.76,0,Samsung Galaxy A26 5G,2026-10-31 14:43:42,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,4.93,0,Samsung Galaxy A26 5G,2026-10-31 14:59:32,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,5.28,0,Samsung Galaxy A26 5G,2026-10-31 14:59:35,2026-10-31,2026-10,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,32.0,4.1,0,Samsung Galaxy A26 5G,2026-10-31 15:15:47,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,32.0,3.99,0,Samsung Galaxy A26 5G,2026-10-31 15:15:48,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.72,0,Samsung Galaxy A26 5G,2026-10-31 15:17:36,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.17,0,Samsung Galaxy A26 5G,2026-10-31 15:17:42,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.19,0,Samsung Galaxy A26 5G,2026-10-31 15:17:44,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.2,0,Samsung Galaxy A26 5G,2026-10-31 15:17:45,2026-10-31,2026-10,15,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,250.0,2.18,0,Samsung Galaxy A26 5G,2026-10-31 15:17:56,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.37,0,Samsung Galaxy A26 5G,2026-10-31 15:17:59,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.29,0,Samsung Galaxy A26 5G,2026-10-31 15:18:04,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.37,0,Samsung Galaxy A26 5G,2026-10-31 15:18:32,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.19,0,Samsung Galaxy A26 5G,2026-10-31 15:18:42,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.28,0,Samsung Galaxy A26 5G,2026-10-31 15:18:53,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.4,0,Samsung Galaxy A26 5G,2026-10-31 15:25:11,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.33,0,Samsung Galaxy A26 5G,2026-10-31 15:40:54,2026-10-31,2026-10,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-11-01 11:04:44,2026-11-01,2026-11,11,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-01 11:04:49,2026-11-01,2026-11,11,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,125.0,3.27,0,Samsung Galaxy A26 5G,2026-11-04 11:37:56,2026-11-04,2026-11,11,Wednesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,80.0,3.99,0,Samsung Galaxy A26 5G,2026-11-04 11:46:20,2026-11-04,2026-11,11,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,3.82,0,Samsung Galaxy A26 5G,2026-11-04 11:46:24,2026-11-04,2026-11,11,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,3.89,0,Samsung Galaxy A26 5G,2026-11-04 11:46:27,2026-11-04,2026-11,11,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,125.0,3.44,0,Samsung Galaxy A26 5G,2026-11-04 11:49:31,2026-11-04,2026-11,11,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-06 16:56:55,2026-11-06,2026-11,16,Friday
+Kalina,2448,3264,Pionowe,,,Tylny,320.0,,0,Samsung Galaxy A26 5G,2026-11-06 18:26:27,2026-11-06,2026-11,18,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.52,0,Samsung Galaxy A26 5G,2026-11-06 18:27:27,2026-11-06,2026-11,18,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-11-06 18:33:40,2026-11-06,2026-11,18,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.28,0,Samsung Galaxy A26 5G,2026-11-06 18:36:22,2026-11-06,2026-11,18,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.31,0,Samsung Galaxy A26 5G,2026-11-06 18:36:24,2026-11-06,2026-11,18,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.62,0,Samsung Galaxy A26 5G,2026-11-06 19:04:42,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.68,0,Samsung Galaxy A26 5G,2026-11-06 19:04:44,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.67,0,Samsung Galaxy A26 5G,2026-11-06 19:04:45,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,1.48,0,Samsung Galaxy A26 5G,2026-11-06 19:25:01,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,1.44,0,Samsung Galaxy A26 5G,2026-11-06 19:25:03,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.21,0,Samsung Galaxy A26 5G,2026-11-06 19:25:11,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.23,0,Samsung Galaxy A26 5G,2026-11-06 19:25:13,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.12,0,Samsung Galaxy A26 5G,2026-11-06 19:30:59,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.01,0,Samsung Galaxy A26 5G,2026-11-06 19:31:01,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.74,0,Samsung Galaxy A26 5G,2026-11-06 19:31:16,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.8,0,Samsung Galaxy A26 5G,2026-11-06 19:52:07,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.79,0,Samsung Galaxy A26 5G,2026-11-06 19:52:09,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.78,0,Samsung Galaxy A26 5G,2026-11-06 19:52:14,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.75,0,Samsung Galaxy A26 5G,2026-11-06 19:52:17,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.85,0,Samsung Galaxy A26 5G,2026-11-06 19:52:18,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.8,0,Samsung Galaxy A26 5G,2026-11-06 19:52:21,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.84,0,Samsung Galaxy A26 5G,2026-11-06 19:55:02,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.82,0,Samsung Galaxy A26 5G,2026-11-06 19:55:04,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.8,0,Samsung Galaxy A26 5G,2026-11-06 19:55:06,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.79,0,Samsung Galaxy A26 5G,2026-11-06 19:55:07,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.83,0,Samsung Galaxy A26 5G,2026-11-06 19:55:21,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.75,0,Samsung Galaxy A26 5G,2026-11-06 19:55:23,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.75,0,Samsung Galaxy A26 5G,2026-11-06 19:55:24,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.69,0,Samsung Galaxy A26 5G,2026-11-06 19:55:26,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.72,0,Samsung Galaxy A26 5G,2026-11-06 19:55:28,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.03,0,Samsung Galaxy A26 5G,2026-11-06 19:56:09,2026-11-06,2026-11,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.91,0,Samsung Galaxy A26 5G,2026-11-06 19:56:17,2026-11-06,2026-11,19,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,320.0,0.39,0,Samsung Galaxy A26 5G,2026-11-06 19:56:50,2026-11-06,2026-11,19,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,320.0,0.42,0,Samsung Galaxy A26 5G,2026-11-06 19:56:56,2026-11-06,2026-11,19,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,320.0,0.45,0,Samsung Galaxy A26 5G,2026-11-06 19:56:58,2026-11-06,2026-11,19,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,320.0,0.7,0,Samsung Galaxy A26 5G,2026-11-06 19:58:20,2026-11-06,2026-11,19,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,320.0,0.61,0,Samsung Galaxy A26 5G,2026-11-06 19:58:21,2026-11-06,2026-11,19,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,250.0,0.66,0,Samsung Galaxy A26 5G,2026-11-06 19:58:23,2026-11-06,2026-11,19,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,320.0,0.5,0,Samsung Galaxy A26 5G,2026-11-06 19:58:31,2026-11-06,2026-11,19,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,320.0,0.6,0,Samsung Galaxy A26 5G,2026-11-06 19:58:32,2026-11-06,2026-11,19,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,500.0,0.3,0,Samsung Galaxy A26 5G,2026-11-06 20:02:52,2026-11-06,2026-11,20,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-11-06 20:03:09,2026-11-06,2026-11,20,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-11-06 20:06:37,2026-11-06,2026-11,20,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-11-06 20:06:47,2026-11-06,2026-11,20,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-11-06 20:06:48,2026-11-06,2026-11,20,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-11-06 20:06:53,2026-11-06,2026-11,20,Friday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),800.0,,0,Samsung Galaxy A26 5G,2026-11-06 20:07:14,2026-11-06,2026-11,20,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,4.01,0,Samsung Galaxy A26 5G,2026-11-07 14:01:20,2026-11-07,2026-11,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-07 14:34:51,2026-11-07,2026-11,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-11-10 18:32:12,2026-11-10,2026-11,18,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-10 18:35:43,2026-11-10,2026-11,18,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-11-10 19:11:54,2026-11-10,2026-11,19,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-11-10 19:12:06,2026-11-10,2026-11,19,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,2.48,0,Samsung Galaxy A26 5G,2026-11-13 11:35:41,2026-11-13,2026-11,11,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.53,0,Samsung Galaxy A26 5G,2026-11-13 11:35:42,2026-11-13,2026-11,11,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,160.0,2.27,0,Samsung Galaxy A26 5G,2026-11-13 11:37:20,2026-11-13,2026-11,11,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-11-14 20:08:52,2026-11-14,2026-11,20,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-11-14 20:08:58,2026-11-14,2026-11,20,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-14 20:09:02,2026-11-14,2026-11,20,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-14 20:09:12,2026-11-14,2026-11,20,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-14 20:09:17,2026-11-14,2026-11,20,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-11-14 20:09:27,2026-11-14,2026-11,20,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-14 20:09:30,2026-11-14,2026-11,20,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-16 00:09:21,2026-11-16,2026-11,0,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-16 00:09:28,2026-11-16,2026-11,0,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-16 00:09:33,2026-11-16,2026-11,0,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.5,0,Samsung Galaxy A26 5G,2026-11-16 15:34:55,2026-11-16,2026-11,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.39,0,Samsung Galaxy A26 5G,2026-11-16 15:35:01,2026-11-16,2026-11,15,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,1.93,0,Samsung Galaxy A26 5G,2026-11-16 15:36:38,2026-11-16,2026-11,15,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,160.0,3.26,0,Samsung Galaxy A26 5G,2026-11-16 15:41:17,2026-11-16,2026-11,15,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,320.0,1.98,0,Samsung Galaxy A26 5G,2026-11-17 12:55:20,2026-11-17,2026-11,12,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.87,0,Samsung Galaxy A26 5G,2026-11-17 13:14:59,2026-11-17,2026-11,13,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.76,0,Samsung Galaxy A26 5G,2026-11-17 15:59:15,2026-11-17,2026-11,15,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-17 16:21:08,2026-11-17,2026-11,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.71,0,Samsung Galaxy A26 5G,2026-11-18 16:44:51,2026-11-18,2026-11,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.94,0,Samsung Galaxy A26 5G,2026-11-18 16:46:45,2026-11-18,2026-11,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,125.0,3.05,0,Samsung Galaxy A26 5G,2026-11-18 16:47:11,2026-11-18,2026-11,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,125.0,3.07,0,Samsung Galaxy A26 5G,2026-11-18 16:47:11,2026-11-18,2026-11,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,125.0,3.21,0,Samsung Galaxy A26 5G,2026-11-18 16:47:33,2026-11-18,2026-11,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,125.0,3.0,0,Samsung Galaxy A26 5G,2026-11-18 16:48:31,2026-11-18,2026-11,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-11-18 17:26:27,2026-11-18,2026-11,17,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.75,0,Samsung Galaxy A26 5G,2026-11-18 20:44:45,2026-11-18,2026-11,20,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,0.21,0,Samsung Galaxy A26 5G,2026-11-19 19:02:33,2026-11-19,2026-11,19,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-11-19 19:03:01,2026-11-19,2026-11,19,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,0.25,0,Samsung Galaxy A26 5G,2026-11-19 19:03:06,2026-11-19,2026-11,19,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-11-19 19:08:24,2026-11-19,2026-11,19,Thursday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),1600.0,,0,Samsung Galaxy A26 5G,2026-11-19 19:21:52,2026-11-19,2026-11,19,Thursday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),1600.0,,0,Samsung Galaxy A26 5G,2026-11-19 19:21:55,2026-11-19,2026-11,19,Thursday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),2000.0,,0,Samsung Galaxy A26 5G,2026-11-19 19:22:02,2026-11-19,2026-11,19,Thursday
+Kalina,4128,3096,Poziome,,,Przedni (Selfie),2000.0,,0,Samsung Galaxy A26 5G,2026-11-19 19:22:04,2026-11-19,2026-11,19,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,0.86,0,Samsung Galaxy A26 5G,2026-11-20 15:00:24,2026-11-20,2026-11,15,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,64.0,3.16,0,Samsung Galaxy A26 5G,2026-11-20 15:05:11,2026-11-20,2026-11,15,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,40.0,3.62,0,Samsung Galaxy A26 5G,2026-11-20 15:07:44,2026-11-20,2026-11,15,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,64.0,2.97,0,Samsung Galaxy A26 5G,2026-11-20 15:07:49,2026-11-20,2026-11,15,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,200.0,2.67,0,Samsung Galaxy A26 5G,2026-11-20 15:08:03,2026-11-20,2026-11,15,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,200.0,2.79,0,Samsung Galaxy A26 5G,2026-11-20 15:08:18,2026-11-20,2026-11,15,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-11-20 15:28:47,2026-11-20,2026-11,15,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-11-20 15:28:51,2026-11-20,2026-11,15,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-11-20 15:32:21,2026-11-20,2026-11,15,Friday
+Kalina,2448,3264,Pionowe,,,Tylny,640.0,,0,Samsung Galaxy A26 5G,2026-11-20 15:32:27,2026-11-20,2026-11,15,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-20 15:32:31,2026-11-20,2026-11,15,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-11-20 15:32:46,2026-11-20,2026-11,15,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-20 15:32:53,2026-11-20,2026-11,15,Friday
+Kalina,2448,3264,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-11-20 15:34:09,2026-11-20,2026-11,15,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,640.0,0.1,0,Samsung Galaxy A26 5G,2026-11-20 15:34:14,2026-11-20,2026-11,15,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-20 15:34:19,2026-11-20,2026-11,15,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-11-20 15:58:52,2026-11-20,2026-11,15,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-20 15:58:56,2026-11-20,2026-11,15,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,500.0,0.19,0,Samsung Galaxy A26 5G,2026-11-20 15:59:25,2026-11-20,2026-11,15,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-20 16:04:55,2026-11-20,2026-11,16,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-11-20 16:04:58,2026-11-20,2026-11,16,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-11-20 16:09:01,2026-11-20,2026-11,16,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,1000.0,,0,Samsung Galaxy A26 5G,2026-11-20 16:09:57,2026-11-20,2026-11,16,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,1250.0,,0,Samsung Galaxy A26 5G,2026-11-20 16:10:02,2026-11-20,2026-11,16,Friday
+Kalina,3060,4080,Pionowe,,,Tylny,1600.0,,0,Samsung Galaxy A26 5G,2026-11-20 16:10:15,2026-11-20,2026-11,16,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,1250.0,,0,Samsung Galaxy A26 5G,2026-11-20 22:08:59,2026-11-20,2026-11,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,0.0,1,Samsung Galaxy A26 5G,2026-11-20 22:09:09,2026-11-20,2026-11,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,0.0,1,Samsung Galaxy A26 5G,2026-11-20 22:09:17,2026-11-20,2026-11,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,20.0,2.75,1,Samsung Galaxy A26 5G,2026-11-21 13:22:59,2026-11-21,2026-11,13,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,2.76,1,Samsung Galaxy A26 5G,2026-11-21 13:23:02,2026-11-21,2026-11,13,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,125.0,2.73,1,Samsung Galaxy A26 5G,2026-11-21 14:04:51,2026-11-21,2026-11,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,2.41,0,Samsung Galaxy A26 5G,2026-11-21 14:05:00,2026-11-21,2026-11,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,3.58,0,Samsung Galaxy A26 5G,2026-11-21 14:05:43,2026-11-21,2026-11,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,3.07,0,Samsung Galaxy A26 5G,2026-11-21 14:08:08,2026-11-21,2026-11,14,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,64.0,3.44,0,Samsung Galaxy A26 5G,2026-11-21 14:08:11,2026-11-21,2026-11,14,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,200.0,2.52,0,Samsung Galaxy A26 5G,2026-11-21 14:10:23,2026-11-21,2026-11,14,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,320.0,2.38,0,Samsung Galaxy A26 5G,2026-11-21 14:10:25,2026-11-21,2026-11,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,125.0,2.07,0,Samsung Galaxy A26 5G,2026-11-21 14:23:09,2026-11-21,2026-11,14,Saturday
+Kalina,2448,3264,Pionowe,,,Tylny,64.0,1.76,0,Samsung Galaxy A26 5G,2026-11-21 14:23:13,2026-11-21,2026-11,14,Saturday
+Kalina,2448,3264,Pionowe,,,Tylny,64.0,1.76,0,Samsung Galaxy A26 5G,2026-11-21 14:23:15,2026-11-21,2026-11,14,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,160.0,1.95,0,Samsung Galaxy A26 5G,2026-11-21 14:23:18,2026-11-21,2026-11,14,Saturday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,160.0,1.85,0,Samsung Galaxy A26 5G,2026-11-21 14:23:20,2026-11-21,2026-11,14,Saturday
+Kalina,2448,3264,Pionowe,,,Tylny,64.0,1.8,0,Samsung Galaxy A26 5G,2026-11-21 14:23:42,2026-11-21,2026-11,14,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.45,0,Samsung Galaxy A26 5G,2026-11-23 14:20:10,2026-11-23,2026-11,14,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,1.42,0,Samsung Galaxy A26 5G,2026-11-23 14:20:12,2026-11-23,2026-11,14,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,250.0,1.43,0,Samsung Galaxy A26 5G,2026-11-23 14:20:16,2026-11-23,2026-11,14,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,500.0,1.5,0,Samsung Galaxy A26 5G,2026-11-23 14:20:18,2026-11-23,2026-11,14,Monday
+Kalina,3060,4080,Pionowe,,,Tylny,1000.0,,0,Samsung Galaxy A26 5G,2026-11-24 18:12:07,2026-11-24,2026-11,18,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,1250.0,,0,Samsung Galaxy A26 5G,2026-11-24 18:12:07,2026-11-24,2026-11,18,Tuesday
+Kalina,3096,4128,Pionowe,,,Przedni (Selfie),640.0,,0,Samsung Galaxy A26 5G,2026-11-24 18:56:10,2026-11-24,2026-11,18,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,0.27,0,Samsung Galaxy A26 5G,2026-11-25 10:28:39,2026-11-25,2026-11,10,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.04,0,Samsung Galaxy A26 5G,2026-11-25 19:45:43,2026-11-25,2026-11,19,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.24,0,Samsung Galaxy A26 5G,2026-11-26 11:30:41,2026-11-26,2026-11,11,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,125.0,3.34,0,Samsung Galaxy A26 5G,2026-11-26 11:45:48,2026-11-26,2026-11,11,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,125.0,3.32,0,Samsung Galaxy A26 5G,2026-11-26 11:45:51,2026-11-26,2026-11,11,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.69,0,Samsung Galaxy A26 5G,2026-11-26 15:45:29,2026-11-26,2026-11,15,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,3.69,0,Samsung Galaxy A26 5G,2026-11-29 20:22:46,2026-11-29,2026-11,20,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,100.0,3.56,0,Samsung Galaxy A26 5G,2026-11-29 20:23:26,2026-11-29,2026-11,20,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.24,0,Samsung Galaxy A26 5G,2026-11-30 19:38:47,2026-11-30,2026-11,19,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.8,0,Samsung Galaxy A26 5G,2026-12-02 14:09:19,2026-12-02,2026-12,14,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,320.0,2.18,0,Samsung Galaxy A26 5G,2026-12-03 11:49:29,2026-12-03,2026-12,11,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,100.0,3.87,0,Samsung Galaxy A26 5G,2026-12-03 12:33:42,2026-12-03,2026-12,12,Thursday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,250.0,1.54,0,Samsung Galaxy A26 5G,2026-12-04 11:59:29,2026-12-04,2026-12,11,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,250.0,1.61,0,Samsung Galaxy A26 5G,2026-12-04 13:12:13,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.51,0,Samsung Galaxy A26 5G,2026-12-04 13:20:11,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.61,0,Samsung Galaxy A26 5G,2026-12-04 13:20:14,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.64,0,Samsung Galaxy A26 5G,2026-12-04 13:20:15,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,1.03,0,Samsung Galaxy A26 5G,2026-12-04 13:26:34,2026-12-04,2026-12,13,Friday
+Kalina,2448,3264,Pionowe,,,Tylny,125.0,1.46,0,Samsung Galaxy A26 5G,2026-12-04 13:26:40,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,2.3,0,Samsung Galaxy A26 5G,2026-12-04 13:26:45,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,2.12,0,Samsung Galaxy A26 5G,2026-12-04 13:26:48,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.51,0,Samsung Galaxy A26 5G,2026-12-04 13:26:55,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,0.6,0,Samsung Galaxy A26 5G,2026-12-04 13:27:20,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,0.51,0,Samsung Galaxy A26 5G,2026-12-04 13:27:22,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,2.23,0,Samsung Galaxy A26 5G,2026-12-04 13:27:56,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.14,0,Samsung Galaxy A26 5G,2026-12-04 13:28:16,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.5,0,Samsung Galaxy A26 5G,2026-12-04 13:28:18,2026-12-04,2026-12,13,Friday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,250.0,0.55,0,Samsung Galaxy A26 5G,2026-12-04 13:28:25,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.58,0,Samsung Galaxy A26 5G,2026-12-04 13:28:27,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,0.79,0,Samsung Galaxy A26 5G,2026-12-04 13:28:29,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,0.83,0,Samsung Galaxy A26 5G,2026-12-04 13:28:31,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.09,0,Samsung Galaxy A26 5G,2026-12-04 13:28:38,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,0.98,0,Samsung Galaxy A26 5G,2026-12-04 13:28:40,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.04,0,Samsung Galaxy A26 5G,2026-12-04 13:28:55,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.07,0,Samsung Galaxy A26 5G,2026-12-04 13:28:56,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.05,0,Samsung Galaxy A26 5G,2026-12-04 13:28:57,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-12-04 13:47:55,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-04 13:51:07,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-04 13:51:08,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-04 13:51:09,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-04 13:51:10,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-04 13:51:12,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-12-04 13:51:13,2026-12-04,2026-12,13,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-04 19:39:36,2026-12-04,2026-12,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-04 19:43:43,2026-12-04,2026-12,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-12-04 19:44:45,2026-12-04,2026-12,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-04 19:45:38,2026-12-04,2026-12,19,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,125.0,3.42,0,Samsung Galaxy A26 5G,2026-12-05 12:59:06,2026-12-05,2026-12,12,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.01,0,Samsung Galaxy A26 5G,2026-12-05 12:59:46,2026-12-05,2026-12,12,Saturday
+Kalina,2692,3966,Pionowe,,,Nieznany / Inny,100.0,3.75,0,Samsung Galaxy A26 5G,2026-12-05 15:06:19,2026-12-05,2026-12,15,Saturday
+Kalina,2633,3817,Pionowe,,,Nieznany / Inny,100.0,3.76,0,Samsung Galaxy A26 5G,2026-12-05 15:06:26,2026-12-05,2026-12,15,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.6,0,Samsung Galaxy A26 5G,2026-12-05 22:26:07,2026-12-05,2026-12,22,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,2.89,0,Samsung Galaxy A26 5G,2026-12-05 22:26:27,2026-12-05,2026-12,22,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.75,0,Samsung Galaxy A26 5G,2026-12-05 23:57:34,2026-12-05,2026-12,23,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,125.0,2.26,0,Samsung Galaxy A26 5G,2026-12-06 12:04:09,2026-12-06,2026-12,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-12-06 12:04:14,2026-12-06,2026-12,12,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,1.63,0,Samsung Galaxy A26 5G,2026-12-07 17:54:09,2026-12-07,2026-12,17,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,80.0,3.85,0,Samsung Galaxy A26 5G,2026-12-08 16:37:31,2026-12-08,2026-12,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Tylny,250.0,1.19,0,Samsung Galaxy A26 5G,2026-12-09 16:19:48,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,250.0,1.44,0,Samsung Galaxy A26 5G,2026-12-09 16:20:34,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,250.0,1.49,0,Samsung Galaxy A26 5G,2026-12-09 16:21:25,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,250.0,1.26,0,Samsung Galaxy A26 5G,2026-12-09 16:24:16,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,250.0,1.4,0,Samsung Galaxy A26 5G,2026-12-09 16:25:07,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,320.0,1.02,0,Samsung Galaxy A26 5G,2026-12-09 16:25:56,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,320.0,1.07,0,Samsung Galaxy A26 5G,2026-12-09 16:26:34,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,320.0,0.33,0,Samsung Galaxy A26 5G,2026-12-09 16:27:45,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,250.0,1.49,0,Samsung Galaxy A26 5G,2026-12-09 16:27:52,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-12-09 16:33:25,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-12-09 16:33:26,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-12-09 16:33:27,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-12-09 16:33:28,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-12-09 16:33:29,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-12-09 16:33:29,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-09 16:33:30,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-12-09 16:33:30,2026-12-09,2026-12,16,Wednesday
+Kalina,3060,4080,Pionowe,,,Tylny,2000.0,,0,Samsung Galaxy A26 5G,2026-12-11 22:26:35,2026-12-11,2026-12,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,800.0,,0,Samsung Galaxy A26 5G,2026-12-12 20:57:40,2026-12-12,2026-12,20,Saturday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-12-13 18:44:36,2026-12-13,2026-12,18,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-12-13 18:44:43,2026-12-13,2026-12,18,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-12-13 18:44:51,2026-12-13,2026-12,18,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-12-13 18:45:02,2026-12-13,2026-12,18,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,500.0,,0,Samsung Galaxy A26 5G,2026-12-13 18:45:10,2026-12-13,2026-12,18,Sunday
+Kalina,3060,4080,Pionowe,,,Tylny,640.0,,0,Samsung Galaxy A26 5G,2026-12-13 18:45:15,2026-12-13,2026-12,18,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-13 23:42:30,2026-12-13,2026-12,23,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-12-13 23:42:37,2026-12-13,2026-12,23,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-13 23:42:41,2026-12-13,2026-12,23,Sunday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,320.0,,0,Samsung Galaxy A26 5G,2026-12-14 23:10:13,2026-12-14,2026-12,23,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,320.0,0.03,0,Samsung Galaxy A26 5G,2026-12-14 23:10:19,2026-12-14,2026-12,23,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-12-14 23:10:26,2026-12-14,2026-12,23,Monday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,320.0,,0,Samsung Galaxy A26 5G,2026-12-14 23:10:32,2026-12-14,2026-12,23,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.39,0,Samsung Galaxy A26 5G,2026-12-16 15:14:22,2026-12-16,2026-12,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.49,0,Samsung Galaxy A26 5G,2026-12-16 15:15:03,2026-12-16,2026-12,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.8,0,Samsung Galaxy A26 5G,2026-12-16 15:20:42,2026-12-16,2026-12,15,Wednesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,2.36,0,Samsung Galaxy A26 5G,2026-12-17 14:16:22,2026-12-17,2026-12,14,Thursday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.6,0,Samsung Galaxy A26 5G,2026-12-17 16:57:22,2026-12-17,2026-12,16,Thursday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),1250.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:13:02,2026-12-18,2026-12,22,Friday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),1250.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:13:08,2026-12-18,2026-12,22,Friday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),1250.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:13:10,2026-12-18,2026-12,22,Friday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),1250.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:13:12,2026-12-18,2026-12,22,Friday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),1250.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:13:14,2026-12-18,2026-12,22,Friday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),1250.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:13:15,2026-12-18,2026-12,22,Friday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),1600.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:25:57,2026-12-18,2026-12,22,Friday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),2000.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:25:58,2026-12-18,2026-12,22,Friday
+Kalina,3096,4128,Pionowe,,,Przedni (Selfie),3200.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:26:00,2026-12-18,2026-12,22,Friday
+Kalina,3096,4128,Pionowe,,,Przedni (Selfie),2000.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:26:10,2026-12-18,2026-12,22,Friday
+Kalina,3096,4128,Pionowe,,,Przedni (Selfie),2000.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:26:12,2026-12-18,2026-12,22,Friday
+Kalina,3096,4128,Pionowe,,,Przedni (Selfie),3200.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:26:13,2026-12-18,2026-12,22,Friday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),3200.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:26:18,2026-12-18,2026-12,22,Friday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),2500.0,,0,Samsung Galaxy A26 5G,2026-12-18 22:26:32,2026-12-18,2026-12,22,Friday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-12-19 19:49:22,2026-12-19,2026-12,19,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,500.0,,0,Samsung Galaxy A26 5G,2026-12-19 19:49:23,2026-12-19,2026-12,19,Saturday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,0.08,0,Samsung Galaxy A26 5G,2026-12-19 22:34:58,2026-12-19,2026-12,22,Saturday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),1600.0,,0,Samsung Galaxy A26 5G,2026-12-20 01:31:07,2026-12-20,2026-12,1,Sunday
+Kalina,2556,3408,Pionowe,,,Przedni (Selfie),1600.0,,0,Samsung Galaxy A26 5G,2026-12-20 01:31:08,2026-12-20,2026-12,1,Sunday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-21 19:12:49,2026-12-21,2026-12,19,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,640.0,,0,Samsung Galaxy A26 5G,2026-12-21 19:12:52,2026-12-21,2026-12,19,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,160.0,3.4,0,Samsung Galaxy A26 5G,2026-12-21 21:48:26,2026-12-21,2026-12,21,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.14,0,Samsung Galaxy A26 5G,2026-12-21 21:48:31,2026-12-21,2026-12,21,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.23,0,Samsung Galaxy A26 5G,2026-12-21 21:48:33,2026-12-21,2026-12,21,Monday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-12-22 16:35:26,2026-12-22,2026-12,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,,0,Samsung Galaxy A26 5G,2026-12-22 16:35:28,2026-12-22,2026-12,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,320.0,0.58,0,Samsung Galaxy A26 5G,2026-12-22 16:35:31,2026-12-22,2026-12,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,250.0,0.84,0,Samsung Galaxy A26 5G,2026-12-22 16:35:32,2026-12-22,2026-12,16,Tuesday
+Kalina,2448,3264,Pionowe,,,Tylny,160.0,1.94,0,Samsung Galaxy A26 5G,2026-12-22 16:44:26,2026-12-22,2026-12,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,200.0,2.58,0,Samsung Galaxy A26 5G,2026-12-22 16:44:33,2026-12-22,2026-12,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.32,0,Samsung Galaxy A26 5G,2026-12-22 16:44:38,2026-12-22,2026-12,16,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,125.0,2.07,0,Samsung Galaxy A26 5G,2026-12-22 16:44:45,2026-12-22,2026-12,16,Tuesday
+Kalina,3060,4080,Pionowe,,,Nieznany / Inny,400.0,1.78,0,Samsung Galaxy A26 5G,2026-12-22 16:45:27,2026-12-22,2026-12,16,Tuesday
+Kalina,4080,3060,Poziome,,,Nieznany / Inny,320.0,2.13,0,Samsung Galaxy A26 5G,2026-12-22 17:39:04,2026-12-22,2026-12,17,Tuesday
+Kalina,3264,2448,Poziome,,,Tylny,200.0,1.52,0,Samsung Galaxy A26 5G,2026-12-22 17:39:06,2026-12-22,2026-12,17,Tuesday
