@@ -6,7 +6,7 @@ import re
 import pandas as pd
 from PIL import Image, ExifTags
 
-# Obsługa zdjęć HEIC/HEIF z iPhone'a
+# Obsługa zdjęć HEIC/HEIF (Samsung również potrafi zapisywać w HEIF)
 try:
     from pillow_heif import register_heif_opener
     register_heif_opener()
@@ -18,7 +18,7 @@ except ImportError:
 OWNER_NAME = "Szymon"
 PHOTOS_FOLDER = r"/Users/szymon/Pictures/zdjecia"
 GPS_ROUNDING = 3  # Zaokrąglenie GPS dla prywatności (~100 m)
-VALID_EXTENSIONS = (".heic", ".heif", ".jpg", ".jpeg", ".png", ".webp")
+VALID_EXTENSIONS = (".jpg", ".jpeg", ".heic", ".heif", ".png", ".webp")
 # ================================================
 
 CSV_COLUMNS = [
@@ -40,28 +40,39 @@ CSV_COLUMNS = [
     "dzien_tygodnia",
 ]
 
-# Natywne rozdzielczości ekranów iPhone'ów (min, max) do rozpoznawania screenshotów
-IPHONE_SCREEN_RESOLUTIONS = {
-    (640, 960),
-    (640, 1136),
-    (750, 1334),
-    (828, 1792),
+# Najpopularniejsze natywne rozdzielczości ekranów telefonów Samsung Galaxy (min, max)
+SAMSUNG_SCREEN_RESOLUTIONS = {
+    (720, 1280),
+    (720, 1480),
+    (720, 1520),
+    (720, 1560),
+    (720, 1600),
+    (904, 2316),   # Galaxy Z Fold (ekran zewnętrzny)
+    (968, 2376),   # Galaxy Z Fold 6 (ekran zewnętrzny)
     (1080, 1920),
+    (1080, 2220),
+    (1080, 2280),
     (1080, 2340),
-    (1125, 2436),
-    (1170, 2532),
-    (1179, 2556),
-    (1206, 2622),
-    (1242, 2208),
-    (1242, 2688),
-    (1260, 2736),
-    (1284, 2778),
-    (1290, 2796),
-    (1320, 2868),
+    (1080, 2400),
+    (1080, 2640),  # Galaxy Z Flip
+    (1440, 2560),
+    (1440, 2960),
+    (1440, 3040),
+    (1440, 3088),
+    (1440, 3120),
+    (1440, 3200),
+    (1812, 2176),  # Galaxy Z Fold (ekran wewnętrzny)
+    (1856, 2160),  # Galaxy Z Fold 6 (ekran wewnętrzny)
 }
 
-# Natywne rozdzielczości iPadów (min, max) do odfiltrowania screenshotów z iPada
-IPAD_RESOLUTIONS = {
+# Rozdzielczości tabletów Samsung Galaxy Tab i iPadów do odfiltrowania screenshotów
+TABLET_RESOLUTIONS = {
+    (800, 1340),
+    (1200, 1920),
+    (1200, 2000),
+    (1600, 2560),
+    (1752, 2800),
+    (1848, 2960),
     (768, 1024),
     (1488, 2266),
     (1536, 2048),
@@ -69,13 +80,20 @@ IPAD_RESOLUTIONS = {
     (1640, 2360),
     (1668, 2224),
     (1668, 2388),
-    (1668, 2420),
     (2048, 2732),
-    (2064, 2752),
 }
+
+SAMSUNG_MODEL_PREFIXES = (
+    "sm-", "gt-", "sc-", "sch-", "sgh-", "shv-", "shw-", "sph-", "samsung", "galaxy"
+)
+SAMSUNG_TABLET_PREFIXES = ("sm-t", "sm-x", "sm-p", "gt-p")
 
 DATE_PATTERN = re.compile(
     r"(\d{4})[:\-/](\d{2})[:\-/](\d{2})[T _](\d{2})[:.](\d{2})[:.](\d{2})"
+)
+# Format nazw plików Samsunga: 20240512_183045.jpg, Screenshot_20240512-183045_Chrome.png
+COMPACT_DATE_PATTERN = re.compile(
+    r"(?<!\d)((?:19|20)\d{2})(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])[_T\- ]([01]\d|2[0-3])([0-5]\d)([0-5]\d)(?!\d)"
 )
 XMP_DATE_PATTERN = re.compile(
     r"(?:DateTimeOriginal|DateCreated|CreateDate)[^>\"']*[>=\"']+"
@@ -99,7 +117,7 @@ def safe_float(value):
 
 
 def safe_get_ifd(exif_raw, ifd_tag):
-    """Bezpiecznie pobiera podsekcję EXIF (chroni przed uszkodzonymi tagami w PNG/JPG)."""
+    """Bezpiecznie pobiera podsekcję EXIF (chroni przed uszkodzonymi tagami)."""
     if not exif_raw:
         return {}
     try:
@@ -150,7 +168,7 @@ def get_gps_coords(gps_info):
 
 
 def decode_user_comment(raw_val):
-    """Dekoduje pole EXIF UserComment (np. b'ASCII\\x00\\x00\\x00Screenshot')."""
+    """Dekoduje pole EXIF UserComment."""
     if not raw_val:
         return ""
     if isinstance(raw_val, bytes):
@@ -178,20 +196,34 @@ def get_xmp_text(img):
     return ""
 
 
+def is_apple_icc_profile(icc_bytes):
+    """Wykrywa profil ICC Apple (odfiltrowuje przypadkowe screeny z iPhone'a/Maca)."""
+    if not icc_bytes or not isinstance(icc_bytes, bytes):
+        return False
+    return any(marker in icc_bytes for marker in (b"APPL", b"appl", b"Apple"))
+
+
 def normalize_date_str(raw_date):
     """Normalizuje datę do formatu 'YYYY:MM:DD HH:MM:SS'."""
     if not raw_date:
         return None
     cleaned = str(raw_date).strip("\x00 ")
+
     match = DATE_PATTERN.search(cleaned)
-    if not match:
-        return None
-    y, m, d, hh, mm, ss = match.groups()
-    return f"{y}:{m}:{d} {hh}:{mm}:{ss}"
+    if match:
+        y, m, d, hh, mm, ss = match.groups()
+        return f"{y}:{m}:{d} {hh}:{mm}:{ss}"
+
+    compact = COMPACT_DATE_PATTERN.search(cleaned)
+    if compact:
+        y, m, d, hh, mm, ss = compact.groups()
+        return f"{y}:{m}:{d} {hh}:{mm}:{ss}"
+
+    return None
 
 
 def get_file_fallback_date(filepath):
-    """Zapasowo odczytuje datę z systemu plików macOS (wcześniejsza z birthtime/mtime)."""
+    """Zapasowo odczytuje datę z systemu plików (wcześniejsza z birthtime/mtime)."""
     try:
         stat = os.stat(filepath)
         timestamps = []
@@ -212,8 +244,8 @@ def extract_date_str(filepath, exif, exif_sub, xmp_text, img_info):
     Kolejność szukania daty:
     1. EXIF (DateTimeOriginal -> DateTimeDigitized -> DateTime)
     2. XMP / metadane tekstowe PNG
-    3. Data z nazwy pliku (jeśli występuje)
-    4. Data pliku z systemu macOS (birthtime / mtime) — dla Messengera i screenów bez EXIF
+    3. Nazwa pliku Samsunga (np. 20240512_183045.jpg, Screenshot_20240512-183045_App.png)
+    4. Data pliku z systemu plików — dla Messengera/WhatsAppa bez EXIF
     """
     candidates = [
         exif_sub.get("DateTimeOriginal"),
@@ -238,17 +270,17 @@ def extract_date_str(filepath, exif, exif_sub, xmp_text, img_info):
 
     filename_date = normalize_date_str(os.path.basename(filepath))
     if filename_date:
-        return filename_date, True
+        return filename_date, False
 
     return get_file_fallback_date(filepath), True
 
 
-def classify_iphone_image(filepath, ext, exif, exif_sub, width, height, xmp_text):
+def classify_samsung_image(filepath, ext, exif, exif_sub, img, width, height, xmp_text):
     """
-    Zwraca (czy_z_iphona, czy_screenshot, powod_odrzucenia).
-    - Odrzuca pliki z wyraźnymi metadanymi innych urządzeń (Android, aparaty, iPad, Mac).
-    - Przepuszcza zdjęcia z aparatu iPhone'a, screenshoty (PNG/JPG) oraz zdjęcia z aplikacji
-      iOS czyszczących EXIF (np. aparat Messengera, WhatsApp, Instagram).
+    Zwraca (czy_z_samsunga, czy_screenshot, powod_odrzucenia).
+    - Odrzuca inne marki (Apple, Xiaomi, Google, Canon itd.) oraz tablety Galaxy Tab.
+    - Przepuszcza zdjęcia z aparatu Samsunga, screenshoty (JPG/PNG) oraz zdjęcia z aplikacji
+      czyszczących EXIF (Messenger, WhatsApp, Instagram).
     """
     make = str(exif.get("Make") or "").strip("\x00 ")
     model = str(exif.get("Model") or "").strip("\x00 ")
@@ -263,16 +295,21 @@ def classify_iphone_image(filepath, ext, exif, exif_sub, width, height, xmp_text
     xmp_l = xmp_text.lower()
     fname_l = os.path.basename(filepath).lower()
 
-    # 1. Twarde odrzucenie innych marek i urządzeń (nie-iPhone)
-    if model_l and "iphone" not in model_l:
-        return False, False, f"inny_model ({model})"
-    if make_l and "apple" not in make_l:
+    # 1. Twarde odrzucenie innych marek i urządzeń (nie-Samsung oraz tablety Galaxy Tab)
+    if make_l and "samsung" not in make_l:
         return False, False, f"inna_marka ({make})"
-    if "ipad" in lens_l or "ipad" in xmp_l:
-        return False, False, "ipad"
-    if any(os_name in software_l for os_name in ("android", "windows", "mac os x", "macos")):
-        if "iphone" not in model_l:
+    if model_l:
+        if model_l.startswith(SAMSUNG_TABLET_PREFIXES) or "tab" in model_l:
+            return False, False, f"tablet_samsung ({model})"
+        if not ("samsung" in make_l or model_l.startswith(SAMSUNG_MODEL_PREFIXES)):
+            return False, False, f"inny_model ({model})"
+    if any(other in lens_l or other in xmp_l for other in ("iphone", "ipad")):
+        return False, False, "apple_metadane"
+    if any(os_name in software_l for os_name in ("ios", "macos", "mac os", "windows")):
+        if "samsung" not in make_l:
             return False, False, f"inny_system ({software})"
+    if not make_l and not model_l and is_apple_icc_profile(img.info.get("icc_profile")):
+        return False, False, "apple_icc"
 
     dims = tuple(sorted((width, height)))
     has_camera_exposure = any(
@@ -280,45 +317,65 @@ def classify_iphone_image(filepath, ext, exif, exif_sub, width, height, xmp_text
         for tag in ("ExposureTime", "FNumber", "FocalLength", "ISOSpeedRatings", "PhotographicSensitivity")
     )
 
-    # 2. Rozpoznanie zrzutu ekranu (PNG lub JPG z EXIF Screenshot / rozdzielczością ekranu iPhone'a)
+    # 2. Rozpoznanie zrzutu ekranu (Samsung zapisuje screeny jako JPG lub PNG)
     is_screenshot = (
         "screenshot" in user_comment.lower()
         or "screenshot" in xmp_l
-        or "screenshot" in fname_l
+        or fname_l.startswith("screenshot")
         or "zrzut ekranu" in fname_l
         or (ext == ".png" and not has_camera_exposure and not lens_l)
-        or (not make_l and not model_l and not has_camera_exposure and dims in IPHONE_SCREEN_RESOLUTIONS)
+        or (not make_l and not model_l and not has_camera_exposure and dims in SAMSUNG_SCREEN_RESOLUTIONS)
     )
 
-    if is_screenshot and dims in IPAD_RESOLUTIONS:
-        return False, False, "ipad_screenshot"
+    if is_screenshot and not model_l and dims in TABLET_RESOLUTIONS:
+        return False, False, "tablet_screenshot"
 
-    # 3. Wszystko, co przeszło filtr (iPhone EXIF, screenshoty PNG/JPG, Messenger/app JPG bez EXIF)
     return True, is_screenshot, None
 
 
-def detect_camera_type(lens_model, is_screenshot):
-    """Rozpoznaje screenshot, przedni aparat (selfie), tylny aparat lub aplikację bez EXIF (np. Messenger)."""
+def detect_camera_type(lens_model, exif_sub, is_screenshot):
+    """
+    Rozpoznaje screenshot, przedni aparat (selfie) oraz tylny aparat Samsunga.
+    Samsung często nie zapisuje LensModel — wtedy używa heurystyki ogniskowej (FocalLength vs 35mm eq).
+    """
     if is_screenshot:
         return "Zrzut ekranu"
 
     lens_str = str(lens_model or "").lower()
-    if any(word in lens_str for word in ("front", "truedepth", "selfie")):
+    if any(word in lens_str for word in ("front", "selfie")):
         return "Przedni (Selfie)"
-    if any(word in lens_str for word in ("back", "rear", "wide", "telephoto", "dual", "triple")):
+    if any(word in lens_str for word in ("rear", "back", "wide", "tele", "ultra", "macro")):
         return "Tylny"
+
+    focal_35 = safe_float(exif_sub.get("FocalLengthIn35mmFilm"))
+    focal = safe_float(exif_sub.get("FocalLength"))
+
+    if focal_35:
+        if focal_35 <= 18 or focal_35 >= 45:
+            return "Tylny"
+        if 19 <= focal_35 <= 32 and focal and focal > 0:
+            crop_factor = focal_35 / focal
+            if focal <= 3.8 and crop_factor >= 6.5:
+                return "Przedni (Selfie)"
+            if focal >= 4.2:
+                return "Tylny"
+    elif focal and focal >= 4.2:
+        return "Tylny"
+
     return "Nieznany / Inny"
 
 
 def format_device_name(make, model):
-    """Buduje spójną nazwę urządzenia dla CSV."""
+    """Buduje spójną nazwę urządzenia (Samsung zapisuje Make małymi literami jako 'samsung')."""
     make = str(make or "").strip("\x00 ")
     model = str(model or "").strip("\x00 ")
+    if make.lower() == "samsung":
+        make = "Samsung"
     if make and model:
         return model if model.lower().startswith(make.lower()) else f"{make} {model}"
     if model:
-        return model if model.lower().startswith("apple") else f"Apple {model}"
-    return "Apple iPhone"
+        return model if model.lower().startswith("samsung") else f"Samsung {model}"
+    return "Samsung"
 
 
 def extract_metadata_from_image(filepath):
@@ -334,14 +391,14 @@ def extract_metadata_from_image(filepath):
             gps_ifd = safe_get_ifd(exif_raw, ExifTags.IFD.GPSInfo)
             xmp_text = get_xmp_text(img)
 
-            # Korekta orientacji dla formatów nieobracanych automatycznie przez Pillow (głównie JPG z iPhone'a)
+            # Korekta orientacji dla formatów nieobracanych automatycznie przez Pillow (JPG)
             if ext not in (".heic", ".heif") and exif.get("Orientation") in (5, 6, 7, 8):
                 width, height = height, width
 
-            is_iphone, is_screenshot, reject_reason = classify_iphone_image(
-                filepath, ext, exif, exif_sub, width, height, xmp_text
+            is_samsung, is_screenshot, reject_reason = classify_samsung_image(
+                filepath, ext, exif, exif_sub, img, width, height, xmp_text
             )
-            if not is_iphone:
+            if not is_samsung:
                 return None, reject_reason, False
 
             date_str, used_fallback_date = extract_date_str(
@@ -361,7 +418,7 @@ def extract_metadata_from_image(filepath):
             flash_raw = exif_sub.get("Flash", 0)
             used_flash = int(bool(flash_raw & 1)) if isinstance(flash_raw, int) else 0
 
-            camera_type = detect_camera_type(lens_model, is_screenshot)
+            camera_type = detect_camera_type(lens_model, exif_sub, is_screenshot)
             device_name = format_device_name(exif.get("Make"), exif.get("Model"))
 
             record = {
@@ -390,11 +447,11 @@ def main():
 
     if not HEIF_ENABLED:
         print(
-            "Uwaga: Brak biblioteki 'pillow-heif' — pliki .HEIC zostaną pominięte! "
+            "Uwaga: Brak biblioteki 'pillow-heif' — ewentualne pliki .HEIC zostaną pominięte. "
             "Zainstaluj: /usr/local/bin/python3 -m pip install pillow-heif"
         )
 
-    print(f"Skanowanie folderu: {PHOTOS_FOLDER} dla osoby: {OWNER_NAME} (tylko iPhone)...")
+    print(f"Skanowanie folderu: {PHOTOS_FOLDER} dla osoby: {OWNER_NAME} (tylko Samsung)...")
     records = []
     ext_counter = Counter()
     skip_counter = Counter()
@@ -403,7 +460,7 @@ def main():
 
     for root, _, files in os.walk(PHOTOS_FOLDER):
         for filename in files:
-            if filename.startswith("._"):  # Pomija ukryte pliki zasobów macOS
+            if filename.startswith("._"):
                 continue
             ext = os.path.splitext(filename)[1].lower()
             if ext in VALID_EXTENSIONS:
@@ -443,14 +500,14 @@ def main():
     df = df[CSV_COLUMNS]
 
     df.to_csv(output_file, index=False, encoding="utf-8-sig")
-    
+
     screenshots_count = (df["typ_aparatu"] == "Zrzut ekranu").sum()
     print(f"\nGotowe! Przeskanowano {scanned} plików.")
     print(f"Zapisano {len(df)} rekordów do pliku: '{output_file}'")
     print(f"  - Według formatu: {dict(ext_counter)}")
     print(f"  - Zdjęcia z aparatu / Messengera / inne: {len(df) - screenshots_count}")
     print(f"  - Zrzuty ekranu: {screenshots_count}")
-    print(f"  - Z datą z pliku (brak EXIF, np. Messenger / screen): {fallback_date_count}")
+    print(f"  - Z datą z pliku (brak EXIF i daty w nazwie): {fallback_date_count}")
     print(f"  - Z zapisaną lokalizacją GPS: {df['lat'].notna().sum()} / {len(df)}")
     if skip_counter:
         print(f"  - Pominięte ({sum(skip_counter.values())}): {dict(skip_counter.most_common(5))}")
