@@ -1,4 +1,4 @@
-# Techniki Wizualizacji Danych -- Projekt 2
+# Techniki Wizualizacji Danych - Projekt 2
 
 ## 1. Opis projektu
 Projekt polega na wizualizacji danych ze zdjęć z telefonów Apple oraz Samsung przechowywanych w podanym folderze oraz porównywaniu analiz z różnych folderów (np. od różnych osób).
