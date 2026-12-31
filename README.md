@@ -16,6 +16,10 @@ Program wykorzystuje algorytm K-means w trzech etapach:
 1. W pierwszej kolejności każde ze zdjęć, niebędących zrzutem ekranu, zostaje zmniejszone do rozmiaru 300x300 oraz przekonwertowane z RGB do CIELAB. Algorytm K-means znajduje K barw dominujących w obrazie.
 2. Każda z palet odnalezionych w poprzedniej sekcji zostaje przetworzona przez kolejny algorytm K-means z użyciem wag (uzyskanych poprzez zliczenie wystąpień każdej z barw w danym zdjęciu). W ten sposób zostaje wyselekcjonowany zbiór kolorów występujących w pełnej galerii. Dzięki temu zmniejszamy przestrzeń barw z wielu milionów do zadanej przez parametr `LICZBA_KOLOROW`.
 3. Każda z palet z punktu pierwszego zostaje zakodowana według kolorów wyselekcjonowanych w punkcie 2. Każdy z kolorów zostaje ponownie zważony i w takiej formie trafia do trzeciego algorytmu K-means, który selekcjonuje najczęściej występujące palety barw w całym zbiorze.
+Na zakonczenie palety są eksportowane do pliku .csv po pewnych przekształceniach: oryginalna macierz (LICZBA_PALET,K2,3) jest w pierwszej kolejności transponowana do (LICZBA_PALET,3,K2), a następnie łączona do (LICZBA_PALET*3,K2). Jest to konieczne aby dało się zdekodować wartości LICZBA_PALET i K2 z samego pliku .csv i jednocześnie (zgodnie z wymaganiami `np.savetxt`) zapisać macierz dwuwymiarową.
+
+### 3.3 Wizualizacja danych
+Program wczytuje plik .csv w formacie opisanym w poprzednim punkcie. Przedstawia uzyskane palety w postaci siatki w przybliżeniu kwadratowej.
 
 ## 4. TODO:
 - wizualizacja palet barw

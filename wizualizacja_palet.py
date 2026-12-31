@@ -30,14 +30,15 @@ def main():
         img=img.resize((K2,K2))
         obrazy.append(img)
     
-    liczba_rzedow=(LICZBA_PALET//2)+LICZBA_PALET%2
+    liczba_rzedow=int(np.sqrt(LICZBA_PALET))
+    liczba_kolumn=int(LICZBA_PALET/liczba_rzedow)
     fig,ax=plt.subplots(ncols=2,nrows=liczba_rzedow)
     for i in range(liczba_rzedow):
-        for j in range(2):
+        for j in range(liczba_kolumn):
             wykres=ax[i][j]
             wykres.imshow(obrazy[i*2+j])
             wykres.axis("off")
-            wykres.set_title(f"Paleta {i*2+j+1}.")
+            wykres.set_title(f"Paleta {i*liczba_kolumn+j+1}.")
     plt.show()
         
 
