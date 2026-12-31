@@ -5,11 +5,11 @@ Projekt polega na wizualizacji danych ze zdjęć z telefonów Apple oraz Samsung
 
 ## 2. Możliwości
 - eksport metadanych zdjęć
-- analiza palet barw zdjęć
+- analiza palet barw zdjęć i ich wizualizacja
 
 ## 3. Opis programu:
 ### 3.1 Eksport metadanych zdjęć
-Program występuje w dwóch wersjach: `exif-samsung.py` oraz `exif-iphone.py`. Są to dwie wersje tego samego skryptu w zależności od marki telefonu. Skrypt tworzy plik .csv, w ktorym zawierają się informacje wyciągnięte z metadanych zdjęć. (**uwaga:** współrzędne GPS są zaokrąglone z dokładnością do 100m)
+Program występuje w dwóch wersjach: `exif_samsung.py` oraz `exif_iphone.py`. Są to dwie wersje tego samego skryptu w zależności od marki telefonu. Skrypt tworzy plik .csv, w ktorym zawierają się informacje wyciągnięte z metadanych zdjęć. (**uwaga:** współrzędne GPS są zaokrąglone z dokładnością do 100m)
 
 ### 3.2 Analiza palet barw zdjęć
 Program wykorzystuje algorytm K-means w trzech etapach:
