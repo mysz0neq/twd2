@@ -37,6 +37,7 @@ except ImportError:
 # ================= KONFIGURACJA =================
 PHOTOS_FOLDER = "/Users/szymon/Pictures/zdjecia"
 #PHOTOS_FOLDER='/Users/szymon/Documents/Nowy folder (8)'
+DEST_FOLDER="/Users/szymon/Downloads/folder bez nazwy 2"
 VALID_EXTENSIONS = (".heic", ".heif", ".jpg", ".jpeg", ".png", ".webp")
 
 
@@ -157,8 +158,11 @@ def main():
     top_kolory=np.argsort(-zbior_palet_cl,axis=1)[:,:K2]
     zbior_palet_cl=kolory[top_kolory].reshape((-1,3))
     
+    if DEST_FOLDER:
+        np.savetxt(os.path.join(DEST_FOLDER,"palety.csv"),X=np.transpose(kolory[top_kolory],axes=[0,2,1]).reshape((3*LICZBA_PALET,K2)),delimiter=",",header=(','.join([str(i) for i in range(K2)])))
+    
     print("Zakończono sukcesem.")
-    im=Image.new(mode=im1.mode, size=(K2,int(len(zbior_palet_cl)/K2)))
+    im=Image.new(mode="LAB", size=(K2,LICZBA_PALET))
     im.putdata([tuple(k) for k in zbior_palet_cl])
     im=ImageCms.applyTransform(im,lab_to_srgb)
     assert im is not None
