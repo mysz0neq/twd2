@@ -10,8 +10,8 @@ K2=8 #liczba kolorów w palecie z ostatecznego zbioru palet (dla K2>K1 wyniki s�
 KOLORY=32 #liczba kolorów po kwantyzacji
 LICZBA_PALET=4 #liczba znajdowanych palet w zbiorze
 ZAPISZ_PODGLAD_PALET=False #zapisuje zdjecia sklejone z ich paletą barw w folderze /nowe 
-POMIN_SCREENSHOTY=True
-LOGUJ_POMINIETE=False
+POMIN_SCREENSHOTY=True #nie uwzględnia zrzutów ekranu
+LOGUJ_POMINIETE=False #zapisuj nazwy nieuwzględnionych w analizie plików
 
 
 srgb_profile = ImageCms.createProfile(colorSpace="sRGB")
@@ -44,17 +44,18 @@ VALID_EXTENSIONS = (".heic", ".heif", ".jpg", ".jpeg", ".png", ".webp")
 def is_screenshot(img,filename):
     exif = img.getexif()
     exif_ifd = exif.get_ifd(ExifTags.IFD.Exif) if exif else {}
+    if any(
+            tag in exif_ifd
+            for tag in (
+                ExifTags.Base.ExposureTime,
+                ExifTags.Base.FNumber,
+                ExifTags.Base.ISOSpeedRatings,
+            )
+        ):
+            return False
+        
     if "screenshot" in str(exif_ifd.get(ExifTags.Base.UserComment, "")).lower() or "screenshot" in filename.lower() or "zrzut" in filename.lower():
         return True
-    if any(
-        tag in exif_ifd
-        for tag in (
-            ExifTags.Base.ExposureTime,
-            ExifTags.Base.FNumber,
-            ExifTags.Base.ISOSpeedRatings,
-        )
-    ):
-        return False
     
     return False
 
@@ -159,15 +160,12 @@ def main():
     zbior_palet_cl=kolory[top_kolory].reshape((-1,3))
     
     if DEST_FOLDER:
-        np.savetxt(os.path.join(DEST_FOLDER,"palety.csv"),X=np.transpose(kolory[top_kolory],axes=[0,2,1]).reshape((3*LICZBA_PALET,K2)),delimiter=",",header=(','.join([str(i) for i in range(K2)])))
+        np.savetxt(os.path.join(DEST_FOLDER,"palety.csv"),
+                   X=np.transpose(kolory[top_kolory],axes=[0,2,1]).reshape((3*LICZBA_PALET,K2)),
+                   delimiter=",",
+                   header=(','.join([str(i) for i in range(K2)])))
     
     print("Zakończono sukcesem.")
-    im=Image.new(mode="LAB", size=(K2,LICZBA_PALET))
-    im.putdata([tuple(k) for k in zbior_palet_cl])
-    im=ImageCms.applyTransform(im,lab_to_srgb)
-    assert im is not None
-    im.show()
     
-
 if __name__ == "__main__":
     main()
