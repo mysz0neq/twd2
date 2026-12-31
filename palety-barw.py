@@ -11,6 +11,7 @@ KOLORY=32 #liczba kolorów po kwantyzacji
 LICZBA_PALET=4 #liczba znajdowanych palet w zbiorze
 ZAPISZ_PODGLAD_PALET=False #zapisuje zdjecia sklejone z ich paletą barw w folderze /nowe 
 POMIN_SCREENSHOTY=True
+LOGUJ_POMINIETE=False
 
 
 srgb_profile = ImageCms.createProfile(colorSpace="sRGB")
@@ -34,8 +35,8 @@ except ImportError:
     HEIF_ENABLED = False
 
 # ================= KONFIGURACJA =================
-#PHOTOS_FOLDER = "/Users/szymon/Pictures/zdjecia"
-PHOTOS_FOLDER='/Users/szymon/Documents/Nowy folder (8)'
+PHOTOS_FOLDER = "/Users/szymon/Pictures/zdjecia"
+#PHOTOS_FOLDER='/Users/szymon/Documents/Nowy folder (8)'
 VALID_EXTENSIONS = (".heic", ".heif", ".jpg", ".jpeg", ".png", ".webp")
 
 
@@ -86,7 +87,7 @@ def main():
                 try:
                     with Image.open(filepath) as img:
                         if POMIN_SCREENSHOTY and is_screenshot(img,filename):
-                            tqdm.write(f"Pominięto '{filename}' - zrzut ekranu")
+                            if LOGUJ_POMINIETE: tqdm.write(f"Pominięto '{filename}' - zrzut ekranu")
                             c+=1
                             continue
                         im1=img.copy()
@@ -122,15 +123,15 @@ def main():
                             nowa_sciezka = (Path(PHOTOS_FOLDER) / "nowe" / filename).with_suffix(".jpg")
                             im3.save(nowa_sciezka, quality=100)
                 except Exception as e:
-                    tqdm.write(f"Pominięto '{filename}' - {"\033[31m"} BŁĄD {"\033[0m"} - {e}")
+                    if LOGUJ_POMINIETE: tqdm.write(f"Pominięto '{filename}' - {"\033[31m"}BŁĄD{"\033[0m"} - {e}")
                     c+=1
             else:
-                tqdm.write(f"Pominięto '{filename}' - nieobsługiwane rozszerzenie")
+                if LOGUJ_POMINIETE: tqdm.write(f"Pominięto '{filename}' - nieobsługiwane rozszerzenie")
                 c+=1
     
     print("-"*30,
-        f"Przetworzonych zdjęć: {len(palety_list):8d}",
-        f"Pominiętych plików:   {c:8d}",
+        f"Przetworzonych plików: {len(palety_list):8d}",
+        f"Pominiętych plików:    {c:8d}",
         "-"*30,sep="\n")
     print("Tworzenie słownika kolorów...")
     wagi=np.concatenate(wagi,axis=0)
