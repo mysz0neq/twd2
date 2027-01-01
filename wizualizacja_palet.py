@@ -32,7 +32,7 @@ def main():
     
     liczba_rzedow=int(np.sqrt(LICZBA_PALET))
     liczba_kolumn=int(LICZBA_PALET/liczba_rzedow)
-    fig,ax=plt.subplots(ncols=2,nrows=liczba_rzedow)
+    fig,ax=plt.subplots(ncols=liczba_kolumn,nrows=liczba_rzedow)
     fig.suptitle(f"{OWNER_NAME}",fontsize=14,weight="bold")
     for i in range(liczba_rzedow):
         for j in range(liczba_kolumn):
